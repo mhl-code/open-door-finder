@@ -2,7 +2,7 @@
 
 One page. Claude Community Caribbean Impact Lab, Tech Beach, 2 December 2026.
 
-**Open Door is DBJ's prequalification funnel.** Its two recovery and growth programmes total J$12B (M5 J$10B, ORBIT J$2B). Open Door turns the many who hear about it into the few ready to borrow: registered, matched to the right programme in two minutes on a phone, and walking into the right lender with the right papers. Unregistered businesses get the steps to register, not a dead end. It works today on DBJ's public information.
+**Open Door is DBJ's prequalification funnel.** Its two recovery and growth programmes total J$12B (M5 J$10B, ORBIT J$2B). Open Door turns the many who hear about it into the few ready to borrow: registered, matched to the right programme in two minutes on a phone, and walking into the right lender with the right papers. Unregistered businesses get the steps to register, not a dead end. It works today on DBJ's public information. It is the experience layer on top of what DBJ is already building (its credit-assessment pilot, its incoming loan management system and its digitised guarantee process, per the Impact Lab deck), not a competitor to them.
 
 ## Fix first
 
@@ -13,7 +13,7 @@ One page. Claude Community Caribbean Impact Lab, Tech Beach, 2 December 2026.
 
 ## DBJ's pipeline view
 
-Every result says **Ready now**, **Ready next** (gaps that close in weeks) or **Building up** (steps in order). Counted, that tells DBJ how much demand can borrow today, how much is weeks away, and where registration help, records or a plan would unlock the most.
+Every result says **Ready now**, **Ready next** (gaps that close in weeks) or **Building up** (steps in order). Counted, that tells DBJ how much demand can borrow today, how much is weeks away, and where registration help, records or a plan would unlock the most. Success is measured past the loan: loans disbursed, plus jobs kept or created, revenue, and business survival at 12 months.
 
 ## Get the word out
 
@@ -39,7 +39,7 @@ Every result says **Ready now**, **Ready next** (gaps that close in weeks) or **
 
 | | What | Proof |
 |---|---|---|
-| 30 | DBJ checks the rules file and confirms ORBIT's remaining funds. Pilot in St. Elizabeth and Westmoreland with two banks and one microfinance lender. Host on a DBJ address. Lender links run through DBJ's Channel, Relationship & Marketing Division. | Finder completions; referrals; owners arriving with complete papers |
+| 30 | DBJ checks the rules file and confirms ORBIT's remaining funds. Pilot in St. Elizabeth and Westmoreland with two banks and one microfinance lender. Host on a DBJ address. Lender links run through DBJ's Channel, Relationship & Marketing Division. | Finder completions; referrals; owners arriving with complete papers; approved loans per credit officer hour |
 | 60 | WhatsApp and SMS chatbot from the same file (the WhatsApp and text hand-off is live today and works offline). Consent-based referral to lenders. Plain-words checklist live. Cash-flow helper: weekly sales and costs in, monthly cash left shown to the owner, never as a credit score. | Days from first visit to decision; drop-off by step |
 | 90 | Second country file with a Caribbean partner (see Next islands) to prove "settings, not code". Publish the open data format. | A second country live without changing the code |
 
