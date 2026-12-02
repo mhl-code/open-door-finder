@@ -679,6 +679,12 @@
    "es": "Documentos",
    "fr": "Documents",
    "ht": "Papye"
+  },
+  "share": {
+   "en": "Your share",
+   "es": "Su aporte",
+   "fr": "Votre apport",
+   "ht": "Pa ou"
   }
  },
  "programmes": [
@@ -1257,6 +1263,15 @@
      }
     },
     {
+     "k": "share",
+     "v": {
+      "en": "You put in at least 10% (DBJ funds up to 90%)",
+      "es": "Usted aporta al menos 10% (DBJ financia hasta 90%)",
+      "fr": "Vous apportez au moins 10 % (la DBJ finance jusqu'à 90 %)",
+      "ht": "Ou mete omwen 10% (DBJ finanse jiska 90%)"
+     }
+    },
+    {
      "k": "pool",
      "v": {
       "en": "J$2B programme",
@@ -1272,6 +1287,12 @@
      "es": "Cotizaciones (facturas proforma) de los equipos",
      "fr": "Devis (factures pro forma) du matériel",
      "ht": "Devi (fakti pwofòma) pou ekipman an"
+    },
+    {
+     "en": "Proof you can put in 10% of the cost",
+     "es": "Prueba de que puede aportar el 10% del costo",
+     "fr": "Preuve que vous pouvez apporter 10 % du coût",
+     "ht": "Prèv ou ka mete 10% nan pri a"
     }
    ],
    "howTo": {

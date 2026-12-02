@@ -111,6 +111,7 @@ tools/check-matches.js runs the 55-profile match, readiness and handoff test
 docs/HANDOFF-EXAMPLE.md the St. Elizabeth farmer's summary, as the loan officer sees it
 tools/check-conflicts.js lists where sources disagree and which wins
 docs/CONFLICTS.md the conflict table
+docs/CHECKLIST-CHECK.md the group's application checklist, item by item against DBJ
 data/test-profiles.json made-up test businesses and expected matches
 docs/ROADMAP.md       one-page roadmap for DBJ
 docs/DEMO-SCRIPT.md   2-minute demo script

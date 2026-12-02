@@ -17,3 +17,6 @@ The Impact Lab group notes came from Claude and outside research, not from DBJ (
 | Credit Enhancement Facility | A guarantee, not extra money | "Partial cash-backed guarantee that supports loans made by financial institutions" (CEF FAQ) | CNW calls it collateral support | **Agree:** shown as a guarantee on a loan. |
 | M5 collateral help | (not in notes) | 80% (M5 features); FAQ says CEF covers "80-90%" | Gleaner, Dec 2025: up to 80% | **80%**, from DBJ's M5 page. The 90% figure in the press is ORBIT's. |
 | M5 J$50M cap | (not in notes) | Stated for "M5 – Business Recovery" (working capital and refinancing) | None | **Used for all three M5 loans; marked as our assumption for Rebuild.** The card says to confirm it. |
+| ORBIT owner share | Borrower puts in 10% | "90% financing" (ORBIT page) | None | **Agree.** ORBIT card shows "Your share: at least 10%". |
+| CEF coverage | Up to 80% (M5), up to 90% (ORBIT and small loans) | CEF page: 80% of loan up to J$30M; ORBIT page: guarantee up to 90% | None | **DBJ wins.** CEF shows 80%; the 90% shows only on ORBIT. No "small loans" tier. |
+| CEF trading history | Over 24 months (12 for start-ups) | Not stated on the CEF page | None | **Not used.** Finder keeps its general 12-month guide. |
