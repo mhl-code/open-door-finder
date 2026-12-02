@@ -199,14 +199,14 @@
     </article>`;
   };
 
-  const summary = (ms) => {
-    const lines = [t('sumHead'), ''];
+  const summary = (ms, a = S.answers) => {
+    const lines = [t('sumHead'), `${t('sumName')} ____`, `${t('sumContact')} ____`, ''];
     for (const q of qs()) {
-      const v = S.answers[q.id]; if (v === undefined) continue;
+      const v = a[q.id]; if (v === undefined) continue;
       const o = q.options.find((x) => x.v === v);
       lines.push(`${tx(q.short || q.text)}: ${o ? tx(o.label) : v}`);
     }
-    const rd = readiness(S.answers, ms);
+    const rd = readiness(a, ms);
     if (rd) {
       lines.push('', `${t('readiness')}: ${tx(C.readiness.tiers[rd.tier].label)}`);
       if (rd.gaps.length) lines.push(`${t('gapsHead')}: ${rd.gaps.map((g) => tx(g.title)).join('; ')}`);
@@ -215,10 +215,13 @@
     return lines.join('\n');
   };
 
+  // The loan officer's summary for any answers, so the tests can check the whole handoff.
+  window.OpenDoorEngine.handoff = (a, cfg = C) => summary(match(a, cfg), a);
+
   const readyBox = (rd) => {
     if (!rd) return '';
     const T = C.readiness.tiers[rd.tier];
-    const steps = rd.gaps.map((g) => `<li><b>${esc(tx(g.title))}</b> ${esc(tx(g.how))}</li>`).join('');
+    const steps = rd.gaps.map((g) => `<li><b>${esc(tx(g.title))}</b> ${esc(tx(g.how))}${g.note ? ` <span class="small chk">${esc(tx(g.note))}</span>` : ''}</li>`).join('');
     return `<section class="ready r-${rd.tier}">
       <p class="tier">${esc(tx(T.label))}</p>
       <p>${esc(tx(rd.fits || rd.tier !== 'now' ? T.intro : T.introNoMatch || T.intro))}</p>

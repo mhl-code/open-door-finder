@@ -34,6 +34,10 @@ Open Door is DBJ's prequalification funnel. It turns the many businesses who hea
 
 Try the example: tap **See an example: a baker after the hurricane**.
 
+## Why the J$2 million line matters
+
+Most DBJ-backed loans are small. In 2024/25 DBJ's microenterprise lending averaged about J$391,000, and at least about 80% of those loans were under J$2M (our calculation from DBJ's reported totals, not a published figure; source: Impact Lab group notes). That is why the finder splits amounts at J$2M and checks lenders' own small-loan rules there.
+
 ## DBJ's pipeline view
 
 Every result is tagged Ready now, Ready next or Building up. Counted across users, that is DBJ's pipeline: how many businesses can borrow today, how many are weeks away, and how many need help first (registration, records, a plan). It shows where DBJ's money can go now and where technical assistance or partners like JBDC would unlock the most demand.
@@ -81,11 +85,11 @@ A condition is `{ "q": "storm", "in": ["yes"] }`, `{ "q": "size", "notIn": ["lar
 
 Every text field is `{ "en": "...", "es": "...", "fr": "...", "ht": "..." }`.
 
-## Tested: 54 of 54 made-up businesses matched correctly
+## Tested: 55 of 55 made-up businesses matched correctly
 
-`data/test-profiles.json` holds 54 made-up businesses (a storm-hit baker, an unregistered vendor, a large manufacturer and so on). For each, the expected programmes were worked out by hand from DBJ's published eligibility, with the reason written next to it. A profile passes when the finder's first result is one of the expected programmes and nothing it isn't eligible for appears.
+`data/test-profiles.json` holds 55 made-up businesses (a storm-hit baker, a St. Elizabeth farmer, an unregistered vendor, a large manufacturer and so on). For each, the expected programmes were worked out by hand from DBJ's published eligibility, with the reason written next to it. A profile passes when the finder's first result is one of the expected programmes and nothing it isn't eligible for appears.
 
-Each profile also states its expected readiness level. Run it: `node tools/check-matches.js` (uses the same engine as the page, with overrides applied; target 90%). `node tools/check-conflicts.js` lists where sources disagree.
+Each profile also states its expected readiness level. The primary customer, a storm-hit micro farmer in St. Elizabeth, is also walked through to the loan officer's summary, and the test checks that summary (see `docs/HANDOFF-EXAMPLE.md`; `node tools/check-matches.js --show` prints it). Run it: `node tools/check-matches.js` (uses the same engine as the page, with overrides applied; target 90%). `node tools/check-conflicts.js` lists where sources disagree.
 
 The first run scored 26 of 33 and caught three rule faults, now fixed in the data file: M5 Refinance had no J$50M cap, the Credit Enhancement Facility was shown to unregistered businesses (DBJ requires registration), and the general SME loan outranked ORBIT and AgriBiz for businesses in their sectors. Ten more profiles were then written fresh as a check. Result: 43 of 43 (100%). After the Impact Lab briefing (registration required for every loan; ORBIT nearly committed), the expected results for unregistered businesses were updated to "no loan, register first" and the test still passes 43 of 43.
 
@@ -103,7 +107,8 @@ data/ui.json          interface text in four languages
 data/jamaica.json     Jamaica's questions, programmes, lenders and rules
 open-door-jamaica.html  single offline file
 tools/build-single.py builds the single file
-tools/check-matches.js runs the 54-profile match and readiness test
+tools/check-matches.js runs the 55-profile match, readiness and handoff test
+docs/HANDOFF-EXAMPLE.md the St. Elizabeth farmer's summary, as the loan officer sees it
 tools/check-conflicts.js lists where sources disagree and which wins
 docs/CONFLICTS.md the conflict table
 data/test-profiles.json made-up test businesses and expected matches

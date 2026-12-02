@@ -44,7 +44,7 @@ Read this while you screen-record your phone (or a phone-sized browser window). 
 
 **1:50 to 2:00. Close**
 
-> Built only on DBJ's public information, checked today, with sources. Tested on 54 made-up businesses: every one got the right programme and readiness level first. Open source. Open Door: a few questions in, the right programme and lender out.
+> Built only on DBJ's public information, checked today, with sources. Tested on 55 made-up businesses: every one got the right programme and readiness level first. Open source. Open Door: a few questions in, the right programme and lender out.
 
 ---
 

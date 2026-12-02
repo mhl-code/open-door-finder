@@ -57,7 +57,7 @@ An override replaces a rule only if its tier is at least as high as the rule's. 
 
 ## Readiness: ready now, ready next, building up
 
-`readiness.gaps` lists what a business may be missing, in the order to fix it. Each gap has a condition, a `size` (`weeks` or `months`), a title and a `how` line.
+`readiness.gaps` lists what a business may be missing, in the order to fix it. Each gap has a condition, a `size` (`weeks` or `months`), a title and a `how` line, plus an optional `note` that names its source and whether it is confirmed (shown in smaller type).
 
 - **Ready now:** at least one loan fits today. Any gaps are shown as ways to open more options.
 - **Ready next:** no loan fits yet, and there are no more than `nextMaxGaps` gaps, all of size `weeks`.

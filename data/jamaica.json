@@ -406,10 +406,10 @@
   {
    "id": "registered",
    "short": {
-    "en": "Registration",
-    "es": "Registro",
-    "fr": "Enregistrement",
-    "ht": "Enskripsyon"
+    "en": "Registered, with Tax Compliance Letter",
+    "es": "Registrado, con carta de cumplimiento tributario",
+    "fr": "Enregistré, avec attestation de conformité fiscale",
+    "ht": "Anrejistre, ak lèt konfòmite taks"
    },
    "text": {
     "en": "Is the business registered, with a Tax Compliance Letter?",
@@ -2569,10 +2569,16 @@
      "ht": "Anrejistre biznis ou"
     },
     "how": {
-     "en": "Register online with the Companies Office of Jamaica. Farmers also register with RADA.",
-     "es": "Regístrese en línea en la Companies Office of Jamaica. Los agricultores también en RADA.",
-     "fr": "Enregistrez-vous en ligne auprès de la Companies Office of Jamaica. Agriculteurs : aussi auprès de la RADA.",
-     "ht": "Anrejistre sou entènèt nan Companies Office of Jamaica. Kiltivatè anrejistre nan RADA tou."
+     "en": "Registered doesn't mean a company. One owner: register as a sole trader. Two or more: a partnership. A limited company costs more. Farmers registered with RADA count. Pick the cheapest that fits, at the Companies Office of Jamaica.",
+     "es": "Registrado no significa empresa. Un dueño: regístrese como comerciante individual. Dos o más: una sociedad. Una sociedad limitada cuesta más. Los agricultores inscritos en RADA cuentan. Elija la opción más barata que encaje, en la Companies Office of Jamaica.",
+     "fr": "Enregistré ne veut pas dire société. Un seul propriétaire : entrepreneur individuel. Deux ou plus : une société de personnes. Une société à responsabilité limitée coûte plus. Les agriculteurs inscrits à la RADA comptent. Choisissez l'option la moins chère qui convient, à la Companies Office of Jamaica.",
+     "ht": "Anrejistre pa vle di konpayi. Yon sèl pwopriyetè: anrejistre kòm komèsan endividyèl. De oswa plis: yon asosyasyon. Yon konpayi limite koute plis. Kiltivatè ki anrejistre nan RADA konte. Chwazi sa ki pi bon mache a, nan Companies Office of Jamaica."
+    },
+    "note": {
+     "en": "Limited company: J$27,000 plus stamping (MIIC, Dec 2025). Sole trader or partnership from about J$2,500, and the new 10-minute EZ Registration (Observer, Oct 2026), are not confirmed: ask the Companies Office.",
+     "es": "Sociedad limitada: J$27.000 más timbres (MIIC, dic. 2025). Comerciante individual o sociedad desde unos J$2.500, y el nuevo registro EZ de 10 minutos (Observer, oct. 2026), sin confirmar: consulte a la Companies Office.",
+     "fr": "Société limitée : 27 000 J$ plus timbres (MIIC, déc. 2025). Entrepreneur individuel ou société de personnes à partir d'environ 2 500 J$, et le nouvel enregistrement EZ en 10 minutes (Observer, oct. 2026) : non confirmés, demandez à la Companies Office.",
+     "ht": "Konpayi limite: J$27,000 plis tenb (MIIC, des. 2025). Komèsan endividyèl oswa asosyasyon apati anviwon J$2,500, ak nouvo anrejistreman EZ 10 minit lan (Observer, okt. 2026), pa konfime: mande Companies Office."
     }
    },
    {
@@ -2594,10 +2600,16 @@
      "ht": "Pran lèt konfòmite taks ou"
     },
     "how": {
-     "en": "Ask Tax Administration Jamaica for it, with your TRN. Every DBJ loan asks for it.",
-     "es": "Pídala a Tax Administration Jamaica con su TRN. Todo préstamo del DBJ la exige.",
-     "fr": "Demandez-la à Tax Administration Jamaica avec votre TRN. Tout prêt DBJ l'exige.",
-     "ht": "Mande Tax Administration Jamaica li, ak TRN ou. Tout prè DBJ mande l."
+     "en": "Apply to Tax Administration Jamaica with your TRN. Every DBJ loan asks for it. Some lenders call it a Tax Compliance Certificate (TCC).",
+     "es": "Solicítela a Tax Administration Jamaica con su TRN. Todo préstamo del DBJ la exige. Algunos prestamistas la llaman Tax Compliance Certificate (TCC).",
+     "fr": "Demandez-la à Tax Administration Jamaica avec votre TRN. Tout prêt DBJ l'exige. Certains prêteurs l'appellent Tax Compliance Certificate (TCC).",
+     "ht": "Mande Tax Administration Jamaica li, ak TRN ou. Tout prè DBJ mande l. Kèk enstitisyon rele l Tax Compliance Certificate (TCC)."
+    },
+    "note": {
+     "en": "A new company can get it when it registers at the Companies Office, valid three months (MIIC, 2020). Reported but not confirmed: from 1 Dec 2026 TAJ takes applications online only, free.",
+     "es": "Una empresa nueva puede obtenerla al registrarse en la Companies Office, válida tres meses (MIIC, 2020). Sin confirmar: desde el 1 dic. 2026 TAJ solo acepta solicitudes en línea, gratis.",
+     "fr": "Une nouvelle société peut l'obtenir en s'enregistrant à la Companies Office, valable trois mois (MIIC, 2020). Non confirmé : depuis le 1er déc. 2026, TAJ ne prend les demandes qu'en ligne, gratuitement.",
+     "ht": "Yon nouvo konpayi ka jwenn li lè l anrejistre nan Companies Office, valab twa mwa (MIIC, 2020). Pa konfime: depi 1 des. 2026, TAJ pran demand sou entènèt sèlman, gratis."
     }
    },
    {
@@ -2902,6 +2914,24 @@
    "source": "Gleaner, 25 Dec 2025",
    "url": "",
    "status": "expired 31 Mar 2026"
+  },
+  {
+   "id": "access-1.5m",
+   "rule": "Access Financial unsecured loans up to J$1.5M",
+   "below": "TRN only; no registration or tax paper listed",
+   "above": "n/a",
+   "tier": "group-notes",
+   "source": "Impact Lab group notes (2 Dec 2026)",
+   "status": "unconfirmed: check whether DBJ funds back it"
+  },
+  {
+   "id": "dbj-earlier-2m",
+   "rule": "Earlier DBJ credit lines",
+   "below": "No tax certificate",
+   "above": "Tax certificate above J$2M",
+   "tier": "group-notes",
+   "source": "Impact Lab group notes (2 Dec 2026)",
+   "status": "unconfirmed: DBJ's current checklist asks at any amount"
   }
  ]
 }

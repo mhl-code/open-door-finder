@@ -24,6 +24,20 @@ Checked 2 December 2026 from each body's own site or other primary sources. "Unc
 | Haiti | Industrial Development Fund (FDI) under the central bank; BRH Booster PME III | Active | Rediscounts bank loans, credit guarantees, some direct | Booster PME III (300 businesses, Dec 2025) | flashhaiti.com; haitilibre.com |
 | Suriname | No development finance body found | Unconfirmed | IDB and IFC lines through commercial banks | n/a | n/a |
 
+## Rule-pack candidates from the group notes (unverified)
+
+The Impact Lab group notes name five more bodies as candidate country files. Every figure below is from those notes and has not been checked against the body's own site.
+
+| Country | Body | Programme in the notes | Papers the notes list |
+|---|---|---|---|
+| Bahamas | Small Business Development Centre and Bahamas Development Bank | Guaranteed loans up to US$500K from a US$25M pool; equity to US$250K; grants to US$20K | Business licence, National Insurance, SBDC plan sign-off |
+| Barbados | FundAccess and Trust Loan Fund | Business loans up to BDS$150,000 at 6 to 7%; Trust micro-loans BDS$5,000 to 10,000 with no security | Business name registration, tax and National Insurance (eased for Trust loans) |
+| Trinidad and Tobago | National Entrepreneurship Development Company (NEDCO) | Up to TT$250,000 first loan, TT$500,000 repeat, 8% fixed, 5 years, 3-month moratorium | Companies Registry, tax and National Insurance numbers, supplier quotes |
+| Guyana | Small Business Bureau, with the Guyana Development Bank | Guarantees 40 to 70% of collateral on loans up to GYD$30M at 6% through Republic Bank and GBTI | Commercial Registry, tax number, Bureau registration, quotes |
+| Belize | Development Finance Corporation | Micro and small soft loans BZ$15,000 to 25,000; disaster financing | Companies Registry or BELTRAIDE, tax and Social Security |
+
+NEDCO and the Guyana Small Business Bureau are new to this list; the other three are in the table above. Each needs a check of its own site before it becomes a country file.
+
 ## Start with these three
 
 1. **Eastern Caribbean Partial Credit Guarantee Corporation.** Closest to DBJ's guarantee. Banks and credit unions in six hurricane-exposed OECS states already use it: one partner, six countries, and the finder's credit-union channel fits.

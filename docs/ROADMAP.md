@@ -45,7 +45,7 @@ Every result says **Ready now**, **Ready next** (gaps that close in weeks) or **
 
 ## Proof it matches correctly
 
-Tested on 54 made-up businesses with expected matches worked out from DBJ's rules: 54 of 54 got the right programme first and the right readiness level, against a 90% target. The test also caught three rule faults on its first run. DBJ reruns it (`node tools/check-matches.js`) every time a programme changes.
+Tested on 55 made-up businesses with expected matches worked out from DBJ's rules: 55 of 55 got the right programme first and the right readiness level, against a 90% target. The test also caught three rule faults on its first run. DBJ reruns it (`node tools/check-matches.js`) every time a programme changes.
 
 ## Next islands
 

@@ -1531,6 +1531,39 @@
    },
    "basis": "The no-tax-certificate lender loans found are for micro and small businesses.",
    "added": "tax-letter thresholds"
+  },
+  {
+   "id": "p55",
+   "story": "Primary ICP: Melissa-hit micro farmer in St. Elizabeth, crops lost, RADA-registered, some sales records, no collateral, wants J$750k to replant.",
+   "answers": {
+    "need": "restart",
+    "storm": "yes",
+    "sector": "agri",
+    "size": "micro",
+    "age": "established",
+    "registered": "yes",
+    "records": "some",
+    "collateral": "none",
+    "amount": "lt1"
+   },
+   "expect": {
+    "best": [
+     "m5-reboot"
+    ],
+    "mustNotShow": [
+     "lender-small",
+     "m5-refinance"
+    ],
+    "tier": "now",
+    "summaryHas": [
+     "Readiness: Ready now",
+     "M5 Recovery: Reboot",
+     "Business name:",
+     "Contact (phone or email):"
+    ]
+   },
+   "basis": "M5 Reboot is working capital for storm-hit micro and small businesses; RADA registration counts as registered. Walked through to the loan officer's summary.",
+   "added": "ICP"
   }
  ]
 }

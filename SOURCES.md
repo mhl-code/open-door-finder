@@ -54,9 +54,27 @@ The only lower thresholds found are lenders' own products, not DBJ rules. The fi
 | JN Small Business Loans: BizBoost and TEF 5x5x5, **J$2M** | No tax certificate listed | "loans of $2 million and over will require ... a valid tax compliance certificate" | https://www.miic.gov.jm/node/1582 (undated) | Unconfirmed: undated, not stated as DBJ funds |
 | JNSBL micro loan (J$30k to 1M); Access Financial MicroBiz (J$100k to 500k) | TRN, ID, references; no tax certificate listed | n/a | https://www.ceintelligence.com/access_finance/finance_opportunities/view/140 and /view/144 (undated) | Unconfirmed: undated |
 | VM Building Society, all business loan tiers | Tax certificate even for micro | Same; TCL for CEF-guaranteed loans | Checklist dated 13 Feb 2025 | Confirmed: no threshold |
+| Access Financial unsecured loans, up to **J$1.5M** | TRN only; no registration or tax paper listed | n/a | Impact Lab group notes | Unconfirmed: check whether DBJ funds back it |
+| Earlier DBJ credit lines, **J$2M** | No tax certificate | Tax certificate above J$2M | Impact Lab group notes | Unconfirmed: DBJ's current checklist asks at any amount |
 | TAJ one-time certificate, seven hurricane-hit parishes | n/a | n/a | Gleaner, 25 Dec 2025 | Expired 31 Mar 2026 |
 
 Not found: any TAJ rule tying the certificate to a loan amount, or any DBJ page with a band. The lender pages don't say whether the no-certificate loans go to unregistered businesses, so the finder doesn't assume it. The same table is in `thresholds` in `data/jamaica.json`.
+
+## Registration and tax paper guidance (checked 2 December 2026)
+
+Shown in the readiness steps, each with its source:
+
+- Limited company: J$27,000 plus at least J$500 stamping. MIIC, "Register your business" (16 Dec 2025): https://www.miic.gov.jm/register-your-business/. Confirmed.
+- A new company can get its tax paper when it registers at the Companies Office, valid three months. MIIC (21 Jul 2020): https://www.miic.gov.jm/companies-can-get-tcc-coj-upon-registration/. Old page: confirm it still applies.
+- EZ Registration: launched 28 Oct 2026, about 10 minutes, electronic signing. Jamaica Observer (30 Oct 2026). The article doesn't say which business types qualify or when it goes live. Press, unconfirmed for limited companies.
+- Sole trader or partnership from about J$2,500: group notes. The only government page found is from 2006 (J$2,000), so it's unconfirmed.
+- TAJ applications online only and free from 1 Dec 2026: group notes. No TAJ page found, so it's unconfirmed.
+- Registered doesn't mean incorporated: DBJ's checklist asks for a registered business (farmers: RADA), not a company. The finder never pushes incorporation.
+- MIIC hurricane recovery grant: closed 16 Nov 2026 (group notes). It isn't shown in the finder.
+
+## Loan sizes
+
+DBJ's 2024/25 microenterprise lending averaged about J$391,000, and at least about 80% of loans were under J$2M. This is calculated from DBJ's reported totals (J$2.87B to 7,347 microenterprises), not published (group notes).
 
 ## Impact Lab group notes (2 December 2026)
 
@@ -66,6 +84,8 @@ The team confirmed these notes came from Claude and outside research, not from D
 - Tax Compliance Certificate: DBJ's pages say Tax Compliance Letter, so the app uses the Letter.
 - ORBIT nearly committed: DBJ's pages are silent; the press figure above is used instead.
 - J$12B pool and CEF as a guarantee: supported (pool total is our sum of M5 and ORBIT).
+- CEF "up to 90% collateral under J$10M": not on DBJ's pages, so left out.
+- Ideal customer profile (2 Dec): the primary customer, a storm-hit micro farmer in St. Elizabeth, is now a test profile walked through to the loan officer's summary.
 
 ## Example data
 

@@ -45,7 +45,9 @@
   "readiness": "Readiness",
   "gapsHead": "What's missing",
   "widen": "To open more options",
-  "firstStep": "Your first step this week"
+  "firstStep": "Your first step this week",
+  "sumName": "Business name:",
+  "sumContact": "Contact (phone or email):"
  },
  "es": {
   "brand": "Open Door",
@@ -75,7 +77,9 @@
   "readiness": "Preparación",
   "gapsHead": "Lo que falta",
   "widen": "Para abrir más opciones",
-  "firstStep": "Su primer paso esta semana"
+  "firstStep": "Su primer paso esta semana",
+  "sumName": "Nombre del negocio:",
+  "sumContact": "Contacto (teléfono o correo):"
  },
  "fr": {
   "brand": "Open Door",
@@ -105,7 +109,9 @@
   "readiness": "Niveau de préparation",
   "gapsHead": "Ce qui manque",
   "widen": "Pour ouvrir plus d'options",
-  "firstStep": "Votre première étape cette semaine"
+  "firstStep": "Votre première étape cette semaine",
+  "sumName": "Nom de l'entreprise :",
+  "sumContact": "Contact (téléphone ou e-mail) :"
  },
  "ht": {
   "brand": "Open Door",
@@ -135,6 +141,8 @@
   "readiness": "Preparasyon",
   "gapsHead": "Sa ki manke",
   "widen": "Pou louvri plis opsyon",
-  "firstStep": "Premye etap ou semèn sa a"
+  "firstStep": "Premye etap ou semèn sa a",
+  "sumName": "Non biznis la:",
+  "sumContact": "Kontak (telefòn oswa imèl):"
  }
 }
