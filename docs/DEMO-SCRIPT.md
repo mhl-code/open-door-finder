@@ -1,0 +1,51 @@
+# 2-minute demo script
+
+Read this while you screen-record your phone (or a phone-sized browser window). Times are a guide. Practise once.
+
+**Before you record:** open the finder, tap English, and go back to the start screen.
+
+---
+
+**0:00 to 0:15. The problem**
+
+> DBJ doesn't lend to businesses. It funds banks, credit unions and microfinance lenders, who lend on. So after Hurricane Melissa, a baker in St. Elizabeth has to know which programme exists, that she applies at her bank and not at DBJ, and that a DBJ guarantee can cover collateral she doesn't have. Most people don't. Open Door fixes that in two minutes on a phone.
+
+**0:15 to 0:55. The baker**
+
+*Tap "See an example: a baker after the hurricane".*
+
+> Eight questions, one per screen, big buttons. Her answers: rebuild, hit by the hurricane, food processing, micro business, established, registered, no collateral, J$1 to 5 million.
+
+*The results appear.*
+
+> Her best fit is M5 Rebuild: up to J$50 million at 8% fixed, up to 10 years. It tells her why it fits, what to bring, and which lenders to walk into. Second, the Credit Enhancement Facility, because DBJ can guarantee 80% of the loan when she has no collateral.
+
+*Open "Which lenders" and one plain-words term, like "guarantee".*
+
+**0:55 to 1:15. A person decides**
+
+*Point at the yellow box.*
+
+> Every result says this is a guide, not an approval. A person at the lender makes every credit decision.
+
+*Scroll to "Show this to the loan officer". Tap Copy.*
+
+> She shows this summary at the counter, so the first meeting starts in the right place.
+
+**1:15 to 1:35. Four languages**
+
+*Tap Kreyòl, then Español.*
+
+> English, Spanish, French and Kreyòl from day one, including the programme text.
+
+**1:35 to 1:50. Built for the Caribbean**
+
+> No app store, no login, about 70 KB. It works offline, and the whole finder is one file you can send by WhatsApp. Every programme, rule and lender lives in one data file, so DBJ updates terms without touching code, and another country copies the file to launch.
+
+**1:50 to 2:00. Close**
+
+> Built only on DBJ's public information, checked today, with sources. Open source. Open Door: a few questions in, the right programme and lender out.
+
+---
+
+If you have time left, show `data/jamaica.json` on a laptop for five seconds: "these are the rules, as settings."
