@@ -2,7 +2,9 @@
 /* Runs the finder's own engine (app.js) on the made-up profiles in data/test-profiles.json
    and prints the match rate.
    A profile passes when the top result is one of its "best" programmes (or nothing is
-   offered when "best" is empty) and none of its "mustNotShow" programmes appear.
+   offered when "best" is empty), none of its "mustNotShow" programmes appear, and, where
+   the profile gives one, the readiness tier (now / next / eventually) is the expected one.
+   Overrides are applied first, exactly as the page does.
    Usage: node tools/check-matches.js [country]   (default: jamaica) */
 const fs = require('fs');
 const path = require('path');
@@ -24,18 +26,23 @@ const sandbox = {
 };
 vm.createContext(sandbox);
 vm.runInContext(fs.readFileSync(path.join(root, 'app.js'), 'utf8'), sandbox);
-const { match } = window.OpenDoorEngine;
+const { match, applyOverrides, readiness } = window.OpenDoorEngine;
+const CFG = applyOverrides(C);
 
 let pass = 0;
 const fails = [];
 for (const p of T.profiles) {
-  const got = match(p.answers, C).map((r) => r.p.id);
+  const ms = match(p.answers, CFG);
+  const got = ms.map((r) => r.p.id);
+  const tier = readiness(p.answers, ms, CFG).tier;
+  const tierOk = !p.expect.tier || p.expect.tier === tier;
   const top = got[0] || null;
   const topOk = p.expect.best.length ? p.expect.best.includes(top) : top === null;
   const bad = got.filter((id) => (p.expect.mustNotShow || []).includes(id));
-  if (topOk && !bad.length) pass++;
+  if (topOk && !bad.length && tierOk) pass++;
   else fails.push(`${p.id} ${p.story}\n    expected first: ${p.expect.best.join(' or ') || '(nothing)'}; got: ${got.join(', ') || '(nothing)'}` +
-    (bad.length ? `\n    should not show: ${bad.join(', ')}` : ''));
+    (bad.length ? `\n    should not show: ${bad.join(', ')}` : '') +
+    (tierOk ? '' : `\n    expected tier: ${p.expect.tier}; got: ${tier}`));
 }
 const n = T.profiles.length;
 const rate = Math.round((pass / n) * 1000) / 10;

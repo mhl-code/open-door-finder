@@ -34,14 +34,38 @@ All checked 2 December 2026. Public information only. No customer data.
 - Sources disagree on M5 collateral support (80% on DBJ's page, 80 to 90% elsewhere). The app uses DBJ's 80%.
 - Yearly sales bands (J$15M, J$75M, J$425M) follow the Government enterprise size chart in the older guide. The J$425M ceiling matches DBJ's current pages.
 
-## Impact Lab briefing (2 December 2026)
+## Press and government sources (ranked below DBJ's own pages)
 
-Group notes from the lab session, not yet confirmed on DBJ's pages:
+- Caribbean National Weekly, "DBJ expands M5 Recovery Programme as business financing passes J$2 billion", 29 June 2026: ORBIT "has approved J$1.82 billion in financing, with nearly J$971 million disbursed to 52 businesses". Used for ORBIT's status line. https://www.caribbeannationalweekly.com/posts/dbj-expands-m5-recovery-programme-as-business-financing-passes-j2-billion
+- Jamaica Gleaner, 4 December 2025: M5 "is a $10-billion, three-year initiative"; collateral support "up to 80 per cent". https://jamaica-gleaner.com/article/lead-stories/20251205/1b-already-released-banks-kickstart-business-recovery-says-dbj
+- Jamaica Gleaner, 10 December 2025 (JAMFIN): "many MSMEs are not registered and therefore would not qualify for help". https://jamaica-gleaner.com/article/business/20251210/getting-storm-recovery-aid-small-entrepreneurs-complicated-jamfin
+- JIS, 11 September 2025: ORBIT launch, J$2B, "up to $30 million", CEF cover up to 90% for ORBIT. https://jis.gov.jm/dbj-unveils-2b-orbit-loan-facility-to-boost-msmes-in-key-growth-sectors/
+- Readiness steps name the Companies Office of Jamaica, Tax Administration Jamaica and the Jamaica Business Development Corporation (JBDC), which the Ministry of Industry, Investment and Commerce describes as offering services to help MSMEs grow and access finance (miic.gov.jm). How long each step takes is our estimate ("weeks" or "months"), not a published figure.
 
-- ORBIT is close to fully committed. The app flags this and ranks ORBIT below M5.
-- Businesses must be registered to access the loans. The app offers no loan to unregistered businesses, microfinance included.
-- The announced pool is J$12B (M5 J$10B per OPM; ORBIT J$2B per DBJ). The Credit Enhancement Facility is a guarantee on top of a loan, not extra money.
-- Tax compliance: a Tax Compliance Certificate is generally required; some small-business products accept a Tax Compliance Letter. Confirm with the lender.
+## Tax paper thresholds (checked 2 December 2026)
+
+A Tax Compliance Letter (TCL) replaced the printed Tax Compliance Certificate (TCC) from December 2015 (Ministry of Finance Circular No. 3, 17 January 2016: https://www.mof.gov.jm/wp-content/uploads/2016_3.pdf). They are the same proof. DBJ's own pages set **no amount band**: every DBJ-backed loan asks for the letter.
+
+The only lower thresholds found are lenders' own products, not DBJ rules. The finder shows them as "Lender's own small loan (not DBJ funds)", only to registered micro and small businesses still waiting on their letter and asking under J$2 million.
+
+| Threshold | Below | At or above | Source | Status |
+|---|---|---|---|---|
+| DBJ-backed loans (every programme in the finder) | n/a | Tax Compliance Letter at any amount | DBJ how-to-apply (modified Aug 2025) | Confirmed |
+| JN Small Business Loans: BizBoost and TEF 5x5x5, **J$2M** | No tax certificate listed | "loans of $2 million and over will require ... a valid tax compliance certificate" | https://www.miic.gov.jm/node/1582 (undated) | Unconfirmed: undated, not stated as DBJ funds |
+| JNSBL micro loan (J$30k to 1M); Access Financial MicroBiz (J$100k to 500k) | TRN, ID, references; no tax certificate listed | n/a | https://www.ceintelligence.com/access_finance/finance_opportunities/view/140 and /view/144 (undated) | Unconfirmed: undated |
+| VM Building Society, all business loan tiers | Tax certificate even for micro | Same; TCL for CEF-guaranteed loans | Checklist dated 13 Feb 2025 | Confirmed: no threshold |
+| TAJ one-time certificate, seven hurricane-hit parishes | n/a | n/a | Gleaner, 25 Dec 2025 | Expired 31 Mar 2026 |
+
+Not found: any TAJ rule tying the certificate to a loan amount, or any DBJ page with a band. The lender pages don't say whether the no-certificate loans go to unregistered businesses, so the finder doesn't assume it. The same table is in `thresholds` in `data/jamaica.json`.
+
+## Impact Lab group notes (2 December 2026)
+
+The team confirmed these notes came from Claude and outside research, not from DBJ. They rank below DBJ's pages and the press, so they never change the app. Each was checked; see docs/CONFLICTS.md:
+
+- Registration required for every loan: agrees with DBJ's pages.
+- Tax Compliance Certificate: DBJ's pages say Tax Compliance Letter, so the app uses the Letter.
+- ORBIT nearly committed: DBJ's pages are silent; the press figure above is used instead.
+- J$12B pool and CEF as a guarantee: supported (pool total is our sum of M5 and ORBIT).
 
 ## Example data
 

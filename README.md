@@ -15,19 +15,28 @@ Open Door is DBJ's prequalification funnel. It turns the many businesses who hea
 
 ## What it does
 
-1. Eight plain-language questions, one per screen, big tap targets: need, hurricane damage, sector, yearly sales, time in business, registration, collateral, amount.
-2. It returns the best-fitting programmes, ranked, each with:
+1. Nine plain-language questions, one per screen, big tap targets: need, hurricane damage, sector, yearly sales, time in business, registration, sales records, collateral, amount.
+2. It says how ready the business is, at the top, in plain words:
+   - **Ready now:** fits a programme today. Take these papers to this lender.
+   - **Ready next:** one or two gaps that close in weeks (register, get the Tax Compliance Letter). Here's where to go.
+   - Under J$2 million, a registered business still waiting on its Tax Compliance Letter can be ready now for a lender's own small loan that lists only a TRN (not DBJ funds; see the thresholds table in SOURCES.md).
+   - **Building up:** a few steps away. Do them in this order, starting this week.
+3. It returns the best-fitting programmes, ranked, each with:
    - why it fits, in one line
    - the key terms (amount, rate, term, grace period, collateral help)
    - what to bring, built from the answers
    - which lenders to visit, with microfinance and credit unions first for micro or informal businesses
    - a plain-words explainer for each hard term (collateral, guarantee, microfinance, grace period, Tax Compliance Letter, why not DBJ directly)
    - the source and the date it was checked
-3. "Show this to the loan officer": a short summary the owner copies or shows at the counter, so the first meeting starts in the right place.
-4. Honest gaps: if the business isn't registered, it offers no loan and shows how to register, then come back. If it is too new, too large or needs more than J$50 million, it says what to do first.
-5. Live status: ORBIT is flagged as close to fully committed and ranks below M5 where both fit. The Credit Enhancement Facility is shown as what it is: a guarantee on top of a loan, not extra money.
+4. "Show this to the loan officer": a short summary the owner copies or shows at the counter, so the first meeting starts in the right place. It includes the readiness level and any gaps.
+5. Honest gaps: if the business isn't registered, it offers no loan and shows the steps to get ready. If it is too large or needs more than J$50 million, it says what to do instead.
+6. Sources shown and ranked: every rule says where it came from. DBJ's own word beats its public pages, which beat press reports, which beat anything else. When DBJ confirms a rule, it goes in as an override and the card shows "Rule updated" with the source and date (see docs/CONFLICTS.md).
 
 Try the example: tap **See an example: a baker after the hurricane**.
+
+## DBJ's pipeline view
+
+Every result is tagged Ready now, Ready next or Building up. Counted across users, that is DBJ's pipeline: how many businesses can borrow today, how many are weeks away, and how many need help first (registration, records, a plan). It shows where DBJ's money can go now and where technical assistance or partners like JBDC would unlock the most demand.
 
 ## Built to scale across the Caribbean
 
@@ -59,6 +68,8 @@ programmes  id, name, plain summary, base score,
             boosts    [conditions that add points, each with a "why" line]
             facts, bring, howTo, lenders, glossary terms, sources, verify note
 notes       messages shown when conditions hold (e.g. not registered)
+readiness   gaps (condition, size weeks|months, title, how), tier labels
+sourceTiers source ranking; baseTier, minTier; overrides from higher sources
 bring       documents always needed, plus documents added by answer
 glossary    plain-words explanations
 lenders     id, name, type (bank, credit union, microfinance, building society)
@@ -70,11 +81,11 @@ A condition is `{ "q": "storm", "in": ["yes"] }`, `{ "q": "size", "notIn": ["lar
 
 Every text field is `{ "en": "...", "es": "...", "fr": "...", "ht": "..." }`.
 
-## Tested: 43 of 43 made-up businesses matched correctly
+## Tested: 54 of 54 made-up businesses matched correctly
 
-`data/test-profiles.json` holds 43 made-up businesses (a storm-hit baker, an unregistered vendor, a large manufacturer and so on). For each, the expected programmes were worked out by hand from DBJ's published eligibility, with the reason written next to it. A profile passes when the finder's first result is one of the expected programmes and nothing it isn't eligible for appears.
+`data/test-profiles.json` holds 54 made-up businesses (a storm-hit baker, an unregistered vendor, a large manufacturer and so on). For each, the expected programmes were worked out by hand from DBJ's published eligibility, with the reason written next to it. A profile passes when the finder's first result is one of the expected programmes and nothing it isn't eligible for appears.
 
-Run it: `node tools/check-matches.js` (uses the same engine as the page; target 90%).
+Each profile also states its expected readiness level. Run it: `node tools/check-matches.js` (uses the same engine as the page, with overrides applied; target 90%). `node tools/check-conflicts.js` lists where sources disagree.
 
 The first run scored 26 of 33 and caught three rule faults, now fixed in the data file: M5 Refinance had no J$50M cap, the Credit Enhancement Facility was shown to unregistered businesses (DBJ requires registration), and the general SME loan outranked ORBIT and AgriBiz for businesses in their sectors. Ten more profiles were then written fresh as a check. Result: 43 of 43 (100%). After the Impact Lab briefing (registration required for every loan; ORBIT nearly committed), the expected results for unregistered businesses were updated to "no loan, register first" and the test still passes 43 of 43.
 
@@ -92,11 +103,14 @@ data/ui.json          interface text in four languages
 data/jamaica.json     Jamaica's questions, programmes, lenders and rules
 open-door-jamaica.html  single offline file
 tools/build-single.py builds the single file
-tools/check-matches.js runs the 43-profile match test
+tools/check-matches.js runs the 54-profile match and readiness test
+tools/check-conflicts.js lists where sources disagree and which wins
+docs/CONFLICTS.md the conflict table
 data/test-profiles.json made-up test businesses and expected matches
 docs/ROADMAP.md       one-page roadmap for DBJ
 docs/DEMO-SCRIPT.md   2-minute demo script
 docs/ADD-A-COUNTRY.md how another country plugs in
+docs/CARIBBEAN-PARTNERS.md development banks and funders to work through next
 SOURCES.md            every source and what it supports
 ```
 

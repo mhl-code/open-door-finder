@@ -14,11 +14,11 @@ Read this while you screen-record your phone (or a phone-sized browser window). 
 
 *Tap "See an example: a baker after the hurricane".*
 
-> Eight questions, one per screen, big buttons. Her answers: rebuild, hit by the hurricane, food processing, micro business, established, registered, no collateral, J$1 to 5 million.
+> Nine questions, one per screen, big buttons. Her answers: rebuild, hit by the hurricane, food processing, micro business, established, registered, keeps sales records, no collateral, J$2 to 5 million.
 
 *The results appear.*
 
-> Her best fit is M5 Rebuild: up to J$50 million at 8% fixed, up to 10 years. It tells her why it fits, what to bring, and which lenders to walk into. Next is the Credit Enhancement Facility: not extra money, but a DBJ guarantee on her loan, because she has no collateral. ORBIT shows last, flagged as nearly fully committed.
+> At the top it says **Ready now**. Her best fit is M5 Rebuild: up to J$50 million at 8% fixed, up to 10 years. It tells her why it fits, what to bring, and which lenders to walk into. Next is the Credit Enhancement Facility: not extra money, but a DBJ guarantee on her loan, because she has no collateral. ORBIT shows fourth, with DBJ's figure that J$1.82 billion of its J$2 billion was already approved by June.
 
 *Open "Which lenders" and one plain-words term, like "guarantee".*
 
@@ -40,11 +40,11 @@ Read this while you screen-record your phone (or a phone-sized browser window). 
 
 **1:25 to 1:50. Built for the Caribbean**
 
-> Not registered? It offers no loan, just the steps to register and come back, so lenders see ready borrowers. No app store, no login, about 70 KB. It works offline, and the whole finder is one file you can send by WhatsApp. Every programme, rule and lender lives in one data file, so DBJ updates terms without touching code, and another country copies the file to launch.
+> Not registered? It says **Ready next** and lists the two steps, register and get the Tax Compliance Letter, so lenders see ready borrowers and DBJ sees who is weeks away. No app store, no login, about 70 KB. It works offline, and the whole finder is one file you can send by WhatsApp. Every programme, rule and lender lives in one data file, so DBJ updates terms without touching code, and another country copies the file to launch.
 
 **1:50 to 2:00. Close**
 
-> Built only on DBJ's public information, checked today, with sources. Tested on 43 made-up businesses: every one got the right programme first. Open source. Open Door: a few questions in, the right programme and lender out.
+> Built only on DBJ's public information, checked today, with sources. Tested on 54 made-up businesses: every one got the right programme and readiness level first. Open source. Open Door: a few questions in, the right programme and lender out.
 
 ---
 

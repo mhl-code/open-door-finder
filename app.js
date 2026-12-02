@@ -40,8 +40,83 @@
     out.sort((x, y) => y.score - x.score);
     return out;
   };
-  // Exposed so tools/check-matches.js can test the same engine the page uses.
-  window.OpenDoorEngine = { holds, match };
+  /* ---------- overrides ----------
+     Each rule has a source tier. A higher tier replaces a lower one, never the reverse:
+     DBJ direct > DBJ public pages > government and press > group notes > our assumption.
+     Rules in the programme list count as "DBJ public pages" unless ruleTiers says otherwise. */
+  const keysOf = (c) => (c.any ? c.any.flatMap(keysOf) : [c.q]);
+  const same = (x, y) => JSON.stringify(x) === JSON.stringify(y);
+  const applyOverrides = (cfg) => {
+    const c = JSON.parse(JSON.stringify(cfg));
+    const rank = (tier) => ((c.sourceTiers || {})[tier] || {}).rank || 0;
+    const base = rank(c.baseTier || 'dbj-public');
+    const owner = {};
+    for (const p of c.programmes) {
+      const own = (k) => (p.ruleTiers && p.ruleTiers[k] ? rank(p.ruleTiers[k]) : p.tier ? rank(p.tier) : base);
+      for (const r of p.requires || []) for (const k of keysOf(r)) owner[`${p.id}|req:${k}`] = own(`req:${k}`);
+      for (const f of p.facts || []) owner[`${p.id}|fact:${f.k}`] = own(`fact:${f.k}`);
+    }
+    for (const n of c.notes || []) if (n.id) owner[`note|${n.id}`] = n.tier ? rank(n.tier) : base;
+    const log = [];
+    // Sources below minTier never change the app: they are only checked and listed (tools/check-conflicts.js).
+    const floor = rank(c.minTier || 'gov-press');
+    const list = (c.overrides || []).map((o, i) => ({ o, i, r: rank(o.tier) }))
+      .sort((x, y) => (y.r >= floor) - (x.r >= floor) || x.r - y.r || x.i - y.i); // live sources first, then the rest are checked against the result
+    for (const { o, r } of list) {
+      const live = r >= floor;
+      const res = { id: o.id, tier: o.tier, live, applied: [], agrees: [], outranked: [] };
+      const take = (key, wins, agree) => {
+        if ((owner[key] ?? -1) <= r && !(agree() && !live)) { if (live) { owner[key] = r; wins(); } res.applied.push(key); return true; }
+        (agree() ? res.agrees : res.outranked).push(key); return false;
+      };
+      for (const id of o.programmes || []) {
+        const p = c.programmes.find((x) => x.id === id);
+        if (!p) continue;
+        let hit = false;
+        for (const cond of o.requires || []) {
+          const ks = keysOf(cond), key = `${id}|req:${ks.join('+')}`;
+          const old = (p.requires || []).filter((x) => keysOf(x).some((k) => ks.includes(k)));
+          const agree = old.length === 1 && same(old[0], cond);
+          if (ks.every((k) => (owner[`${id}|req:${k}`] ?? -1) <= r) && !(agree && !live)) {
+            if (live) { ks.forEach((k) => { owner[`${id}|req:${k}`] = r; }); p.requires = (p.requires || []).filter((x) => !old.includes(x)).concat(cond); }
+            res.applied.push(key); hit = true;
+          } else (agree ? res.agrees : res.outranked).push(key);
+        }
+        for (const f of o.facts || []) {
+          const prev = (p.facts || []).find((x) => x.k === f.k);
+          if (take(`${id}|fact:${f.k}`, () => { p.facts = (p.facts || []).filter((x) => x.k !== f.k).concat(f); }, () => !!prev && same(prev.v, f.v))) hit = true;
+        }
+        if (o.boosts) { if (live) p.boosts = (p.boosts || []).concat(o.boosts); res.applied.push(`${id}|ranking`); hit = true; }
+        if (hit && live && o.verify) p.verify = o.verify;
+        if (hit && live) (p.updates = p.updates || []).push({ what: o.what, tier: o.tier, source: o.source, date: o.date });
+      }
+      for (const n of o.notes || []) {
+        const prev = (c.notes || []).find((x) => x.id === n.id);
+        take(`note|${n.id}`, () => { c.notes = (c.notes || []).filter((x) => x.id !== n.id).concat({ ...n, from: { tier: o.tier, source: o.source, date: o.date } }); },
+          () => !!prev && same(prev.text, n.text));
+      }
+      log.push(res);
+    }
+    c.overrideLog = log;
+    return c;
+  };
+  /* ---------- readiness ----------
+     Now: fits a loan today. Next: only a few gaps that close in weeks. Eventually: anything longer.
+     Gaps, their order and their size come from the country file (readiness.gaps). */
+  const readiness = (a, ms, cfg = C) => {
+    const R = cfg.readiness;
+    if (!R) return null;
+    const gaps = (R.gaps || []).filter((g) => g.if.every((c) => holds({ ...c, ifUnanswered: false }, a)));
+    const loans = ms.filter((m) => !(R.notLoans || []).includes(m.p.id));
+    let tier = 'now';
+    const fits = loans.length > 0;
+    if (!fits && gaps.length) tier = gaps.length <= (R.nextMaxGaps || 2) && gaps.every((g) => g.size === 'weeks') ? 'next' : 'eventually';
+    return { tier, gaps, fits };
+  };
+  const tierName = (tier) => tx(((C.sourceTiers || {})[tier] || {}).label) || tier;
+
+  // Exposed so the tools/ scripts test the same engine the page uses.
+  window.OpenDoorEngine = { holds, match, applyOverrides, readiness };
 
   const lendersFor = (p, a) => {
     const small = ['micro'].includes(a.size) || ['no', 'working'].includes(a.registered);
@@ -53,7 +128,7 @@
   };
 
   const bringList = (p, a) => {
-    const items = [...(C.bring.always || [])];
+    const items = p.bringOnly ? [...p.bringOnly] : [...(C.bring.always || [])];
     for (const r of C.bring.when || []) if (r.if.every((c) => holds({ ...c, ifUnanswered: false }, a))) items.push(...r.items);
     items.push(...(p.bring || []));
     const seen = new Set();
@@ -120,6 +195,7 @@
       </details>
       ${(p.terms || []).map(term).join('')}
       <p class="src">${esc(t('source'))}: ${(p.sources || []).map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join(', ')}${p.verify ? ` · <em>${esc(tx(p.verify))}</em>` : ''}</p>
+      ${(p.updates || []).map((u) => `<p class="src upd">${esc(t('updated'))}: ${esc(tx(u.what))} (${esc(tierName(u.tier))}, ${esc(u.date)})</p>`).join('')}
     </article>`;
   };
 
@@ -130,8 +206,25 @@
       const o = q.options.find((x) => x.v === v);
       lines.push(`${tx(q.short || q.text)}: ${o ? tx(o.label) : v}`);
     }
-    lines.push('', t('sumAsk') + ' ' + ms.slice(0, 3).map((m) => tx(m.p.name)).join('; '));
+    const rd = readiness(S.answers, ms);
+    if (rd) {
+      lines.push('', `${t('readiness')}: ${tx(C.readiness.tiers[rd.tier].label)}`);
+      if (rd.gaps.length) lines.push(`${t('gapsHead')}: ${rd.gaps.map((g) => tx(g.title)).join('; ')}`);
+    }
+    if (ms.length) lines.push('', t('sumAsk') + ' ' + ms.slice(0, 3).map((m) => tx(m.p.name)).join('; '));
     return lines.join('\n');
+  };
+
+  const readyBox = (rd) => {
+    if (!rd) return '';
+    const T = C.readiness.tiers[rd.tier];
+    const steps = rd.gaps.map((g) => `<li><b>${esc(tx(g.title))}</b> ${esc(tx(g.how))}</li>`).join('');
+    return `<section class="ready r-${rd.tier}">
+      <p class="tier">${esc(tx(T.label))}</p>
+      <p>${esc(tx(rd.fits || rd.tier !== 'now' ? T.intro : T.introNoMatch || T.intro))}</p>
+      ${rd.gaps.length ? `<p class="small"><b>${esc(t(rd.tier === 'now' ? 'widen' : 'gapsHead'))}</b></p><ol class="steps">${steps}</ol>` : ''}
+      ${rd.tier === 'eventually' && rd.gaps.length ? `<p class="first">${esc(t('firstStep'))}: <b>${esc(tx(rd.gaps[0].title))}</b></p>` : ''}
+    </section>`;
   };
 
   const results = () => {
@@ -141,9 +234,10 @@
     $('#main').innerHTML = `
       <section class="res" aria-live="polite">
         ${S.story ? `<p class="story">${esc(tx(C.demo.story))}</p>` : ''}
+        ${readyBox(readiness(S.answers, ms))}
         <h2>${ms.length ? esc(t('found').replace('{n}', Math.min(ms.length, 4))) : esc(t('none'))}</h2>
         <p class="decide">${esc(t('decide'))}</p>
-        ${gaps.map((n) => `<p class="note">${esc(tx(n.text))}</p>`).join('')}
+        ${gaps.map((n) => `<p class="note">${esc(tx(n.text))}${n.from ? ` <span class="small">(${esc(tierName(n.from.tier))}, ${esc(n.from.date)})</span>` : ''}</p>`).join('')}
         ${ms.slice(0, 4).map(card).join('')}
         <section class="handoff">
           <h3>${esc(t('showLender'))}</h3>
@@ -183,7 +277,7 @@
   (pre ? Promise.resolve([pre.ui, pre.country]) :
     Promise.all([fetch('data/ui.json').then((r) => r.json()), fetch(`data/${country}.json`).then((r) => r.json())]))
     .then(([ui, c]) => {
-      UI = ui; C = c;
+      UI = ui; C = applyOverrides(c);
       const saved = store.get('od.lang');
       const nav = (navigator.language || 'en').slice(0, 2);
       S.lang = saved || (UI.languages.some((l) => l.code === nav) ? nav : C.country.defaultLang || 'en');

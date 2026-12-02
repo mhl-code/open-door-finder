@@ -1,5 +1,5 @@
 {
- "about": "Made-up business profiles for testing Open Door's matching. No real people or businesses. 'best' lists the programmes that should come first, worked out from DBJ's published eligibility (see basis and SOURCES.md); an empty list means no programme in the file should be offered. 'mustNotShow' lists programmes the business is not eligible for, which must not appear anywhere in the results. Updated 2 Dec after the group's notes: registration is required for every loan, and ORBIT ranks below M5. Profiles p34 to p43 were written after the first test run and its rule fixes, as a fresh check.",
+ "about": "Made-up business profiles for testing Open Door's matching. No real people or businesses. 'best' lists the programmes that should come first, worked out from DBJ's published eligibility (see basis and SOURCES.md); an empty list means no programme in the file should be offered. 'mustNotShow' lists programmes the business is not eligible for, which must not appear anywhere in the results. Updated 2 Dec after the group's notes: registration is required for every loan, and ORBIT ranks below M5. Each profile also states its readiness tier (now, next, eventually); p44 to p48 test the tiers; p49 to p54 sit either side of the J$2M tax-certificate line and the size limit of the lender small loans. Profiles p34 to p43 were written after the first test run and its rule fixes, as a fresh check.",
  "checked": "2026-12-02",
  "profiles": [
   {
@@ -13,13 +13,14 @@
     "age": "established",
     "registered": "yes",
     "collateral": "none",
-    "amount": "1to5"
+    "amount": "2to5"
    },
    "expect": {
     "best": [
      "m5-rebuild"
     ],
-    "mustNotShow": []
+    "mustNotShow": [],
+    "tier": "now"
    },
    "basis": "M5 Rebuild is for storm damage to premises and equipment, up to J$50M"
   },
@@ -43,7 +44,8 @@
     "mustNotShow": [
      "orbit",
      "micro"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "M5 Rebuild covers up to J$50M; ORBIT excludes tourism and caps at J$30M"
   },
@@ -67,7 +69,8 @@
     "mustNotShow": [
      "m5-rebuild",
      "m5-refinance"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "M5 Reboot is working capital to restart after the storm"
   },
@@ -91,7 +94,8 @@
     "mustNotShow": [
      "m5-rebuild",
      "m5-reboot"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "M5 Refinance replaces existing debt for storm-hit businesses"
   },
@@ -118,7 +122,8 @@
      "m5-refinance",
      "sme",
      "orbit"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "M5 is capped at J$50M; no J$ programme in the file fits, only the advice voucher and the USD-loan note"
   },
@@ -146,7 +151,8 @@
      "m5-refinance",
      "orbit",
      "sme"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "Above the M5 cap; the guarantee can support part of a larger bank loan"
   },
@@ -171,7 +177,8 @@
      "m5-rebuild",
      "m5-reboot",
      "m5-refinance"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "ORBIT is for equipment in manufacturing, up to J$30M"
   },
@@ -186,7 +193,7 @@
     "age": "established",
     "registered": "yes",
     "collateral": "some",
-    "amount": "1to5"
+    "amount": "2to5"
    },
    "expect": {
     "best": [
@@ -196,7 +203,8 @@
      "m5-rebuild",
      "m5-reboot",
      "m5-refinance"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "ORBIT covers health-sector equipment with a guarantee up to 90%"
   },
@@ -221,7 +229,8 @@
      "m5-rebuild",
      "m5-reboot",
      "m5-refinance"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "ORBIT covers the creative industries"
   },
@@ -247,7 +256,8 @@
      "m5-rebuild",
      "m5-reboot",
      "m5-refinance"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "Agro-processing fits ORBIT (priority sector) and AgriBiz (agri value chain)"
   },
@@ -262,7 +272,7 @@
     "age": "established",
     "registered": "yes",
     "collateral": "none",
-    "amount": "1to5"
+    "amount": "2to5"
    },
    "expect": {
     "best": [
@@ -272,7 +282,8 @@
      "m5-rebuild",
      "m5-reboot",
      "m5-refinance"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "AgriBiz is DBJ's farm loan, up to J$40M with a 1-year grace period"
   },
@@ -298,7 +309,8 @@
      "m5-rebuild",
      "m5-reboot",
      "m5-refinance"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "Farm equipment fits ORBIT and AgriBiz"
   },
@@ -325,7 +337,8 @@
      "m5-refinance",
      "orbit",
      "agribiz"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "Retail is outside ORBIT and AgriBiz; the DBJ/MOF SME loan fits"
   },
@@ -353,7 +366,8 @@
      "m5-refinance",
      "orbit",
      "agribiz"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "SME loan, with the Credit Enhancement Facility covering missing collateral"
   },
@@ -380,7 +394,8 @@
      "m5-refinance",
      "orbit",
      "agribiz"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "Transport is outside ORBIT; the SME loan fits"
   },
@@ -407,7 +422,8 @@
      "m5-reboot",
      "m5-refinance",
      "orbit"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "Tourism is outside ORBIT; SME loan plus a guarantee"
   },
@@ -436,7 +452,8 @@
      "cef",
      "micro",
      "vta"
-    ]
+    ],
+    "tier": "next"
    },
    "basis": "Unregistered: every DBJ loan needs a registered business, so the finder offers no loan and shows the register-first steps"
   },
@@ -465,7 +482,8 @@
      "cef",
      "micro",
      "vta"
-    ]
+    ],
+    "tier": "eventually"
    },
    "basis": "Unregistered: every DBJ loan needs a registered business, so the finder offers no loan and shows the register-first steps"
   },
@@ -480,7 +498,7 @@
     "age": "young",
     "registered": "working",
     "collateral": "none",
-    "amount": "1to5"
+    "amount": "2to5"
    },
    "expect": {
     "best": [
@@ -495,7 +513,8 @@
      "sme",
      "cef",
      "micro"
-    ]
+    ],
+    "tier": "next"
    },
    "basis": "Registration not finished: no loan yet; the advice voucher and the finish-registering steps"
   },
@@ -522,7 +541,8 @@
      "m5-refinance",
      "cef",
      "micro"
-    ]
+    ],
+    "tier": "next"
    },
    "basis": "The Technical Assistance Voucher pays for business advice"
   },
@@ -548,7 +568,8 @@
      "m5-rebuild",
      "m5-reboot",
      "m5-refinance"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "Startups get the advice voucher or a microfinance loan first"
   },
@@ -576,7 +597,8 @@
      "cef",
      "micro",
      "vta"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "Sales over J$425M exceed the MSME programmes; the app shows the USD-loan note"
   },
@@ -603,7 +625,8 @@
      "m5-refinance",
      "orbit",
      "sme"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "Above the ORBIT and SME caps; the guarantee supports a larger bank loan"
   },
@@ -629,7 +652,8 @@
      "m5-rebuild",
      "m5-reboot",
      "m5-refinance"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "M5 is for hurricane damage only; ORBIT or the SME loan fit"
   },
@@ -653,7 +677,8 @@
     "mustNotShow": [
      "m5-reboot",
      "m5-refinance"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "M5 Rebuild replaces storm-damaged equipment; ORBIT is nearly committed, so it ranks below M5"
   },
@@ -679,7 +704,8 @@
      "m5-reboot",
      "m5-refinance",
      "orbit"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "M5 is for recovery, not growth; the SME loan fits"
   },
@@ -706,7 +732,8 @@
      "m5-refinance",
      "cef",
      "micro"
-    ]
+    ],
+    "tier": "next"
    },
    "basis": "The advice voucher; no loan was asked for"
   },
@@ -735,7 +762,8 @@
      "cef",
      "micro",
      "vta"
-    ]
+    ],
+    "tier": "next"
    },
    "basis": "Unregistered: every DBJ loan needs a registered business, so the finder offers no loan and shows the register-first steps"
   },
@@ -750,7 +778,7 @@
     "age": "established",
     "registered": "yes",
     "collateral": "none",
-    "amount": "1to5"
+    "amount": "2to5"
    },
    "expect": {
     "best": [
@@ -759,7 +787,8 @@
     "mustNotShow": [
      "m5-rebuild",
      "m5-refinance"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "M5 Reboot is working capital after the storm"
   },
@@ -785,7 +814,8 @@
      "m5-rebuild",
      "m5-reboot",
      "m5-refinance"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "Health is an ORBIT priority sector; the SME loan also fits"
   },
@@ -800,14 +830,15 @@
     "age": "established",
     "registered": "yes",
     "collateral": "none",
-    "amount": "1to5"
+    "amount": "2to5"
    },
    "expect": {
     "best": [
      "m5-rebuild",
      "agribiz"
     ],
-    "mustNotShow": []
+    "mustNotShow": [],
+    "tier": "now"
    },
    "basis": "M5 Rebuild for storm damage; AgriBiz also fits farms"
   },
@@ -834,7 +865,8 @@
      "m5-reboot",
      "m5-refinance",
      "orbit"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "Small loans for micro businesses: microfinance or the SME loan"
   },
@@ -863,7 +895,8 @@
      "cef",
      "micro",
      "vta"
-    ]
+    ],
+    "tier": "next"
    },
    "basis": "Unregistered: every DBJ loan needs a registered business, so the finder offers no loan and shows the register-first steps"
   },
@@ -892,7 +925,8 @@
      "cef",
      "micro",
      "vta"
-    ]
+    ],
+    "tier": "next"
    },
    "basis": "Unregistered: every DBJ loan needs a registered business, so the finder offers no loan and shows the register-first steps",
    "added": "after first fixes"
@@ -918,7 +952,8 @@
      "m5-rebuild",
      "m5-reboot",
      "m5-refinance"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "Agro-processing equipment fits ORBIT",
    "added": "after first fixes"
@@ -944,7 +979,8 @@
      "m5-rebuild",
      "m5-reboot",
      "orbit"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "M5 Refinance covers up to J$50M",
    "added": "after first fixes"
@@ -972,7 +1008,8 @@
      "m5-rebuild",
      "m5-reboot",
      "m5-refinance"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "ORBIT priority sector; guarantee for missing collateral",
    "added": "after first fixes"
@@ -988,7 +1025,7 @@
     "age": "young",
     "registered": "working",
     "collateral": "none",
-    "amount": "1to5"
+    "amount": "2to5"
    },
    "expect": {
     "best": [
@@ -1003,7 +1040,8 @@
      "sme",
      "cef",
      "micro"
-    ]
+    ],
+    "tier": "next"
    },
    "basis": "Registration not finished: no loan yet; the advice voucher and the finish-registering steps",
    "added": "after first fixes"
@@ -1032,7 +1070,8 @@
      "cef",
      "micro",
      "vta"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "Above the M5 cap and the MSME size limit; USD-loan note only",
    "added": "after first fixes"
@@ -1059,7 +1098,8 @@
      "m5-reboot",
      "m5-refinance",
      "cef"
-    ]
+    ],
+    "tier": "eventually"
    },
    "basis": "The advice voucher",
    "added": "after first fixes"
@@ -1075,7 +1115,7 @@
     "age": "established",
     "registered": "yes",
     "collateral": "some",
-    "amount": "1to5"
+    "amount": "2to5"
    },
    "expect": {
     "best": [
@@ -1084,7 +1124,8 @@
     "mustNotShow": [
      "m5-rebuild",
      "m5-refinance"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "M5 Reboot is working capital after the storm",
    "added": "after first fixes"
@@ -1111,7 +1152,8 @@
      "m5-rebuild",
      "m5-reboot",
      "m5-refinance"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "Manufacturing is an ORBIT priority sector",
    "added": "after first fixes"
@@ -1137,10 +1179,358 @@
      "orbit",
      "m5-reboot",
      "m5-refinance"
-    ]
+    ],
+    "tier": "now"
    },
    "basis": "M5 Rebuild for storm damage; retail is outside ORBIT",
    "added": "after first fixes"
+  },
+  {
+   "id": "p44",
+   "story": "Informal market vendor in Half Way Tree: not registered, no records, wants to grow.",
+   "answers": {
+    "need": "grow",
+    "storm": "no",
+    "sector": "retail",
+    "size": "micro",
+    "age": "established",
+    "collateral": "some",
+    "amount": "lt1",
+    "registered": "no",
+    "records": "no"
+   },
+   "expect": {
+    "best": [],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro",
+     "vta"
+    ],
+    "tier": "eventually"
+   },
+   "basis": "DBJ checklist needs registration and a Tax Compliance Letter; no records and no business account add two more steps, one taking months.",
+   "added": "readiness tiers"
+  },
+  {
+   "id": "p45",
+   "story": "Registered micro retailer with some notes on paper, wants J00k to grow.",
+   "answers": {
+    "need": "grow",
+    "storm": "no",
+    "sector": "retail",
+    "size": "micro",
+    "age": "established",
+    "collateral": "some",
+    "amount": "lt1",
+    "registered": "yes",
+    "records": "some"
+   },
+   "expect": {
+    "best": [
+     "sme",
+     "cef",
+     "micro"
+    ],
+    "mustNotShow": [],
+    "tier": "now"
+   },
+   "basis": "Registered with tax letter, so loans fit now; tidying records widens options.",
+   "added": "readiness tiers"
+  },
+  {
+   "id": "p46",
+   "story": "Registered dressmaker still waiting on her tax letter, keeps no records, wants J$3 million.",
+   "answers": {
+    "need": "grow",
+    "storm": "no",
+    "sector": "creative",
+    "size": "micro",
+    "age": "established",
+    "collateral": "some",
+    "amount": "2to5",
+    "registered": "working",
+    "records": "no"
+   },
+   "expect": {
+    "best": [
+     "vta"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro"
+    ],
+    "tier": "eventually"
+   },
+   "basis": "Tax letter, a business account and months of records: more than two gaps, one of them months.",
+   "added": "readiness tiers"
+  },
+  {
+   "id": "p47",
+   "story": "Unregistered mechanic with a sales book, wants J00k for tools.",
+   "answers": {
+    "need": "equipment",
+    "storm": "no",
+    "sector": "transport",
+    "size": "micro",
+    "age": "established",
+    "collateral": "some",
+    "amount": "lt1",
+    "registered": "no",
+    "records": "yes"
+   },
+   "expect": {
+    "best": [],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro",
+     "vta"
+    ],
+    "tier": "next"
+   },
+   "basis": "Two gaps (register, tax letter), both weeks.",
+   "added": "readiness tiers"
+  },
+  {
+   "id": "p48",
+   "story": "Registered small caterer, good books, full collateral, wants lighter payments on an old loan; no storm damage.",
+   "answers": {
+    "need": "refinance",
+    "storm": "no",
+    "sector": "tourism",
+    "size": "small",
+    "age": "established",
+    "collateral": "yes",
+    "amount": "2to5",
+    "registered": "yes",
+    "records": "yes"
+   },
+   "expect": {
+    "best": [
+     "vta"
+    ],
+    "mustNotShow": [
+     "m5-refinance",
+     "cef",
+     "micro"
+    ],
+    "tier": "now"
+   },
+   "basis": "Papers in order, but M5 Refinance needs storm damage, the guarantee is for businesses short on collateral and microfinance is for micro businesses, so no loan fits: ready to talk to a bank.",
+   "added": "readiness tiers"
+  },
+  {
+   "id": "p49",
+   "story": "Registered market stall, tax letter not through yet, wants J$600k to restock.",
+   "answers": {
+    "storm": "no",
+    "sector": "retail",
+    "age": "established",
+    "collateral": "none",
+    "records": "yes",
+    "need": "restart",
+    "size": "micro",
+    "registered": "working",
+    "amount": "lt1"
+   },
+   "expect": {
+    "best": [
+     "lender-small"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro"
+    ],
+    "tier": "now"
+   },
+   "basis": "Under J$2M: lender small loans list TRN, not a tax certificate (JNSBL, Access Financial). DBJ loans still need the Tax Compliance Letter.",
+   "added": "tax-letter thresholds"
+  },
+  {
+   "id": "p50",
+   "story": "Same stall, same papers, but wants J$3 million.",
+   "answers": {
+    "storm": "no",
+    "sector": "retail",
+    "age": "established",
+    "collateral": "none",
+    "records": "yes",
+    "need": "restart",
+    "size": "micro",
+    "registered": "working",
+    "amount": "2to5"
+   },
+   "expect": {
+    "best": [
+     "vta"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro",
+     "lender-small"
+    ],
+    "tier": "next"
+   },
+   "basis": "At J$2M and over JNSBL lists a tax certificate, so no loan fits until the letter comes: one gap, weeks.",
+   "added": "tax-letter thresholds"
+  },
+  {
+   "id": "p51",
+   "story": "Registered small print shop, no tax letter yet, wants J$1.5M for a printer.",
+   "answers": {
+    "storm": "no",
+    "sector": "creative",
+    "age": "established",
+    "collateral": "none",
+    "records": "yes",
+    "need": "equipment",
+    "size": "small",
+    "registered": "working",
+    "amount": "1to2"
+   },
+   "expect": {
+    "best": [
+     "lender-small"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro"
+    ],
+    "tier": "now"
+   },
+   "basis": "J$1 to 2M is under the J$2M line, so the lender small loan fits now.",
+   "added": "tax-letter thresholds"
+  },
+  {
+   "id": "p52",
+   "story": "Registered micro bakery with its tax letter, wants J$1.5M to grow.",
+   "answers": {
+    "storm": "no",
+    "sector": "agro",
+    "age": "established",
+    "collateral": "none",
+    "records": "yes",
+    "need": "grow",
+    "size": "micro",
+    "registered": "yes",
+    "amount": "1to2"
+   },
+   "expect": {
+    "best": [
+     "sme",
+     "micro",
+     "cef",
+     "orbit"
+    ],
+    "mustNotShow": [
+     "lender-small"
+    ],
+    "tier": "now"
+   },
+   "basis": "Has the tax letter, so DBJ-backed loans fit; the no-tax-letter lender loan is not shown.",
+   "added": "tax-letter thresholds"
+  },
+  {
+   "id": "p53",
+   "story": "Unregistered vendor wanting J$300k.",
+   "answers": {
+    "storm": "no",
+    "sector": "retail",
+    "age": "established",
+    "collateral": "none",
+    "records": "yes",
+    "need": "restart",
+    "size": "micro",
+    "registered": "no",
+    "amount": "lt1"
+   },
+   "expect": {
+    "best": [],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro",
+     "lender-small",
+     "vta"
+    ],
+    "tier": "next"
+   },
+   "basis": "The lender pages don't say whether their no-tax-certificate loans go to unregistered businesses, so the finder doesn't assume it (unconfirmed): register first.",
+   "added": "tax-letter thresholds"
+  },
+  {
+   "id": "p54",
+   "story": "Registered medium distributor, no tax letter yet, wants J$800k.",
+   "answers": {
+    "storm": "no",
+    "sector": "transport",
+    "age": "established",
+    "collateral": "none",
+    "records": "yes",
+    "need": "grow",
+    "size": "medium",
+    "registered": "working",
+    "amount": "lt1"
+   },
+   "expect": {
+    "best": [
+     "vta"
+    ],
+    "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro",
+     "lender-small"
+    ],
+    "tier": "next"
+   },
+   "basis": "The no-tax-certificate lender loans found are for micro and small businesses.",
+   "added": "tax-letter thresholds"
   }
  ]
 }

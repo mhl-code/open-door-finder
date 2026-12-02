@@ -16,6 +16,64 @@
    "ht": "Kondisyon yo verifye sou paj piblik DBJ 2 desanm 2026."
   }
  },
+ "sourceTiers": {
+  "dbj-direct": {
+   "rank": 4,
+   "label": {
+    "en": "DBJ, said directly",
+    "es": "DBJ, dicho directamente",
+    "fr": "DBJ, en direct",
+    "ht": "DBJ, li menm ki di l"
+   }
+  },
+  "dbj-public": {
+   "rank": 3,
+   "label": {
+    "en": "DBJ's public pages",
+    "es": "Páginas públicas del DBJ",
+    "fr": "Pages publiques de la DBJ",
+    "ht": "Paj piblik DBJ"
+   }
+  },
+  "gov-press": {
+   "rank": 2,
+   "label": {
+    "en": "Government or press report",
+    "es": "Gobierno o prensa",
+    "fr": "Gouvernement ou presse",
+    "ht": "Gouvènman oswa laprès"
+   }
+  },
+  "lender-public": {
+   "rank": 2,
+   "label": {
+    "en": "Lender's published terms",
+    "es": "Condiciones publicadas del prestamista",
+    "fr": "Conditions publiées du prêteur",
+    "ht": "Kondisyon enstitisyon an pibliye"
+   }
+  },
+  "group-notes": {
+   "rank": 1,
+   "label": {
+    "en": "Impact Lab group notes",
+    "es": "Notas del grupo del Impact Lab",
+    "fr": "Notes du groupe de l'Impact Lab",
+    "ht": "Nòt gwoup Impact Lab"
+   }
+  },
+  "prototype": {
+   "rank": 0,
+   "label": {
+    "en": "Our assumption",
+    "es": "Nuestra suposición",
+    "fr": "Notre hypothèse",
+    "ht": "Sipozisyon pa nou"
+   }
+  }
+ },
+ "baseTier": "dbj-public",
+ "minTier": "gov-press",
  "questions": [
   {
    "id": "need",
@@ -390,6 +448,50 @@
    ]
   },
   {
+   "id": "records",
+   "short": {
+    "en": "Sales records",
+    "es": "Registros de ventas",
+    "fr": "Suivi des ventes",
+    "ht": "Dosye lavant"
+   },
+   "text": {
+    "en": "Do you keep records of your sales?",
+    "es": "¿Lleva registro de sus ventas?",
+    "fr": "Gardez-vous une trace de vos ventes ?",
+    "ht": "Èske ou kenbe dosye sou sa ou vann?"
+   },
+   "options": [
+    {
+     "v": "yes",
+     "label": {
+      "en": "Yes: books, receipts or a business account",
+      "es": "Sí: libros, recibos o cuenta del negocio",
+      "fr": "Oui : cahier, reçus ou compte de l'entreprise",
+      "ht": "Wi: liv, resi oswa kont biznis"
+     }
+    },
+    {
+     "v": "some",
+     "label": {
+      "en": "Some, on paper or my phone",
+      "es": "Algunos, en papel o en el teléfono",
+      "fr": "Un peu, sur papier ou téléphone",
+      "ht": "Kèk, sou papye oswa telefòn mwen"
+     }
+    },
+    {
+     "v": "no",
+     "label": {
+      "en": "Not really",
+      "es": "No mucho",
+      "fr": "Pas vraiment",
+      "ht": "Pa vrèman"
+     }
+    }
+   ]
+  },
+  {
    "id": "collateral",
    "short": {
     "en": "Security for a loan",
@@ -458,12 +560,21 @@
      }
     },
     {
-     "v": "1to5",
+     "v": "1to2",
      "label": {
-      "en": "J$1 to 5 million",
-      "es": "J$1 a 5 millones",
-      "fr": "1 à 5 millions J$",
-      "ht": "1 a 5 milyon J$"
+      "en": "J$1 to 2 million",
+      "es": "J$1 a 2 millones",
+      "fr": "1 à 2 millions J$",
+      "ht": "1 a 2 milyon J$"
+     }
+    },
+    {
+     "v": "2to5",
+     "label": {
+      "en": "J$2 to 5 million",
+      "es": "J$2 a 5 millones",
+      "fr": "2 à 5 millions J$",
+      "ht": "2 a 5 milyon J$"
      }
     },
     {
@@ -556,6 +667,18 @@
    "es": "Qué es",
    "fr": "Ce que c'est",
    "ht": "Sa li ye"
+  },
+  "status": {
+   "en": "Funds used",
+   "es": "Fondos usados",
+   "fr": "Fonds utilisés",
+   "ht": "Lajan ki deja itilize"
+  },
+  "papers": {
+   "en": "Papers",
+   "es": "Documentos",
+   "fr": "Documents",
+   "ht": "Papye"
   }
  },
  "programmes": [
@@ -665,10 +788,10 @@
     {
      "k": "pool",
      "v": {
-      "en": "J$10B of DBJ's J$12B pool (M5 + ORBIT)",
-      "es": "J$10.000M del fondo de J$12.000M del DBJ (M5 + ORBIT)",
-      "fr": "10 Md J$ sur l'enveloppe DBJ de 12 Md J$ (M5 + ORBIT)",
-      "ht": "10 milya J$ nan fon 12 milya J$ DBJ a (M5 + ORBIT)"
+      "en": "J$10B programme (press, Dec 2025); J$12B with ORBIT",
+      "es": "Programa de J$10.000M (prensa, dic. 2025); J$12.000M con ORBIT",
+      "fr": "Programme de 10 Md J$ (presse, déc. 2025) ; 12 Md J$ avec ORBIT",
+      "ht": "Pwogram 10 milya J$ (laprès, des. 2025); 12 milya J$ ak ORBIT"
      }
     }
    ],
@@ -712,10 +835,15 @@
     }
    ],
    "verify": {
-    "en": "Lender list from JIS, June 2026; DBJ's page shows lenders as logos only.",
-    "es": "Lista de prestamistas de JIS, junio 2026.",
-    "fr": "Liste des prêteurs selon JIS, juin 2026.",
-    "ht": "Lis enstitisyon yo soti nan JIS, jen 2026."
+    "en": "Lender list from JIS, June 2026; DBJ's page shows lenders as logos only. DBJ states the J$50M cap for recovery loans; confirm it for Rebuild.",
+    "es": "Lista de prestamistas de JIS, junio 2026. El tope de J$50M figura para recuperación; confírmelo para Reconstruir.",
+    "fr": "Liste des prêteurs selon JIS, juin 2026. Le plafond de 50 M J$ est publié pour la relance ; à confirmer pour Reconstruire.",
+    "ht": "Lis enstitisyon yo soti nan JIS, jen 2026. DBJ bay limit 50 milyon J$ pou rekiperasyon; konfime l pou Rebati."
+   },
+   "ruleTiers": {
+    "fact:pool": "gov-press",
+    "req:amount": "prototype",
+    "fact:amount": "prototype"
    }
   },
   {
@@ -809,10 +937,10 @@
     {
      "k": "pool",
      "v": {
-      "en": "J$10B of DBJ's J$12B pool (M5 + ORBIT)",
-      "es": "J$10.000M del fondo de J$12.000M del DBJ (M5 + ORBIT)",
-      "fr": "10 Md J$ sur l'enveloppe DBJ de 12 Md J$ (M5 + ORBIT)",
-      "ht": "10 milya J$ nan fon 12 milya J$ DBJ a (M5 + ORBIT)"
+      "en": "J$10B programme (press, Dec 2025); J$12B with ORBIT",
+      "es": "Programa de J$10.000M (prensa, dic. 2025); J$12.000M con ORBIT",
+      "fr": "Programme de 10 Md J$ (presse, déc. 2025) ; 12 Md J$ avec ORBIT",
+      "ht": "Pwogram 10 milya J$ (laprès, des. 2025); 12 milya J$ ak ORBIT"
      }
     }
    ],
@@ -849,7 +977,10 @@
      "label": "DBJ M5 page (updated 16 Apr 2026)",
      "url": "https://dbankjm.com/m5-recovery/"
     }
-   ]
+   ],
+   "ruleTiers": {
+    "fact:pool": "gov-press"
+   }
   },
   {
    "id": "m5-refinance",
@@ -933,10 +1064,10 @@
     {
      "k": "pool",
      "v": {
-      "en": "J$10B of DBJ's J$12B pool (M5 + ORBIT)",
-      "es": "J$10.000M del fondo de J$12.000M del DBJ (M5 + ORBIT)",
-      "fr": "10 Md J$ sur l'enveloppe DBJ de 12 Md J$ (M5 + ORBIT)",
-      "ht": "10 milya J$ nan fon 12 milya J$ DBJ a (M5 + ORBIT)"
+      "en": "J$10B programme (press, Dec 2025); J$12B with ORBIT",
+      "es": "Programa de J$10.000M (prensa, dic. 2025); J$12.000M con ORBIT",
+      "fr": "Programme de 10 Md J$ (presse, déc. 2025) ; 12 Md J$ avec ORBIT",
+      "ht": "Pwogram 10 milya J$ (laprès, des. 2025); 12 milya J$ ak ORBIT"
      }
     }
    ],
@@ -971,7 +1102,10 @@
      "label": "DBJ M5 page (updated 16 Apr 2026)",
      "url": "https://dbankjm.com/m5-recovery/"
     }
-   ]
+   ],
+   "ruleTiers": {
+    "fact:pool": "gov-press"
+   }
   },
   {
    "id": "orbit",
@@ -1070,13 +1204,6 @@
       "fr": "Conçu pour la croissance des entreprises des secteurs prioritaires",
       "ht": "Fèt pou fè biznis nan sektè priyorite yo grandi"
      }
-    },
-    {
-     "q": "storm",
-     "in": [
-      "yes"
-     ],
-     "points": -3
     }
    ],
    "facts": [
@@ -1132,10 +1259,10 @@
     {
      "k": "pool",
      "v": {
-      "en": "J$2B programme, close to fully committed",
-      "es": "Programa de J$2.000M, casi comprometido en su totalidad",
-      "fr": "Programme de 2 Md J$, presque entièrement engagé",
-      "ht": "Pwogram 2 milya J$, prèske tout lajan an angaje"
+      "en": "J$2B programme",
+      "es": "Programa de J$2.000M",
+      "fr": "Programme de 2 Md J$",
+      "ht": "Pwogram 2 milya J$"
      }
     }
    ],
@@ -1174,10 +1301,10 @@
     }
    ],
    "verify": {
-    "en": "Funds are close to fully committed (Impact Lab briefing); DBJ's page is dated 2025. Ask the lender if money is still available.",
-    "es": "Fondos casi comprometidos (sesión del Impact Lab); la página del DBJ es de 2025. Pregunte al prestamista si aún hay fondos.",
-    "fr": "Fonds presque entièrement engagés (briefing de l'Impact Lab) ; page DBJ de 2025. Demandez au prêteur s'il reste des fonds.",
-    "ht": "Lajan an prèske fin angaje (brifing Impact Lab); paj DBJ a soti 2025. Mande enstitisyon an si gen lajan toujou."
+    "en": "DBJ's page is dated 2025: ask the lender if a cycle is open and funds remain.",
+    "es": "La página del DBJ es de 2025: pregunte si hay fondos.",
+    "fr": "La page DBJ date de 2025 : demandez s'il reste des fonds.",
+    "ht": "Paj DBJ a soti 2025: mande si gen lajan toujou."
    }
   },
   {
@@ -1665,6 +1792,139 @@
    }
   },
   {
+   "id": "lender-small",
+   "tier": "lender-public",
+   "base": 2,
+   "name": {
+    "en": "Lender's own small loan (not DBJ funds)",
+    "es": "Préstamo pequeño propio del prestamista (sin fondos del DBJ)",
+    "fr": "Petit prêt propre au prêteur (hors fonds DBJ)",
+    "ht": "Ti prè pa enstitisyon an (pa lajan DBJ)"
+   },
+   "plain": {
+    "en": "Some microfinance lenders publish small loans that ask for your TRN, not a tax certificate. A way to start while your Tax Compliance Letter comes through.",
+    "es": "Algunas microfinancieras publican préstamos pequeños que piden su TRN, no un certificado tributario. Una forma de empezar mientras llega su carta.",
+    "fr": "Certaines institutions de microfinance publient de petits prêts qui demandent votre TRN, pas d'attestation fiscale. De quoi démarrer en attendant votre attestation.",
+    "ht": "Kèk mikwofinans pibliye ti prè ki mande TRN ou, pa sètifika taks. Yon fason pou kòmanse pandan lèt taks ou ap vini."
+   },
+   "requires": [
+    {
+     "q": "registered",
+     "in": [
+      "working"
+     ]
+    },
+    {
+     "q": "amount",
+     "in": [
+      "lt1",
+      "1to2"
+     ]
+    },
+    {
+     "q": "size",
+     "in": [
+      "micro",
+      "small"
+     ]
+    },
+    {
+     "q": "need",
+     "notIn": [
+      "help"
+     ]
+    }
+   ],
+   "boosts": [
+    {
+     "q": "amount",
+     "in": [
+      "lt1",
+      "1to2"
+     ],
+     "points": 1,
+     "why": {
+      "en": "Under J$2 million: JN Small Business Loans lists a tax certificate only from J$2 million.",
+      "es": "Menos de J$2 millones: JN Small Business Loans pide el certificado solo desde J$2 millones.",
+      "fr": "Moins de 2 millions J$ : JN Small Business Loans n'exige l'attestation qu'à partir de 2 millions.",
+      "ht": "Mwens pase 2 milyon J$: JN Small Business Loans mande sètifika a sèlman apati 2 milyon."
+     }
+    }
+   ],
+   "facts": [
+    {
+     "k": "rule",
+     "v": {
+      "en": "Small loans; tax certificate listed from J$2M (JNSBL)",
+      "es": "Préstamos pequeños; certificado desde J$2M (JNSBL)",
+      "fr": "Petits prêts ; attestation exigée dès 2 M J$ (JNSBL)",
+      "ht": "Ti prè; sètifika taks apati 2 milyon J$ (JNSBL)"
+     }
+    },
+    {
+     "k": "papers",
+     "v": {
+      "en": "Photo ID, TRN, references (lender lists)",
+      "es": "Identificación, TRN, referencias",
+      "fr": "Pièce d'identité, TRN, références",
+      "ht": "Kat idantite, TRN, referans"
+     }
+    }
+   ],
+   "bringOnly": [
+    {
+     "en": "Photo ID and your TRN",
+     "es": "Identificación con foto y su TRN",
+     "fr": "Pièce d'identité et votre TRN",
+     "ht": "Kat idantite ak TRN ou"
+    },
+    {
+     "en": "Business registration papers",
+     "es": "Documentos de registro del negocio",
+     "fr": "Documents d'enregistrement de l'entreprise",
+     "ht": "Papye enskripsyon biznis la"
+    },
+    {
+     "en": "Two references",
+     "es": "Dos referencias",
+     "fr": "Deux références",
+     "ht": "De referans"
+    },
+    {
+     "en": "Any sales records you have",
+     "es": "Los registros de ventas que tenga",
+     "fr": "Vos relevés de ventes",
+     "ht": "Dosye lavant ou genyen"
+    }
+   ],
+   "howTo": {
+    "en": "Ask a microfinance lender which of its own small loans need only your TRN, and keep applying for your Tax Compliance Letter to open DBJ's programmes.",
+    "es": "Pregunte a una microfinanciera qué préstamos propios piden solo el TRN, y siga tramitando su carta para acceder a los programas del DBJ.",
+    "fr": "Demandez à une institution de microfinance quels prêts n'exigent que le TRN, et poursuivez votre demande d'attestation pour accéder aux programmes DBJ.",
+    "ht": "Mande yon mikwofinans ki ti prè pa l ki mande sèlman TRN, epi kontinye fè demann lèt taks ou pou louvri pwogram DBJ yo."
+   },
+   "lenders": [
+    "jnsbl",
+    "access"
+   ],
+   "sources": [
+    {
+     "label": "JNSBL BizBoost terms (MIIC page, undated)",
+     "url": "https://www.miic.gov.jm/node/1582"
+    },
+    {
+     "label": "JNSBL and Access Financial product listings (undated)",
+     "url": "https://www.ceintelligence.com/access_finance/finance_opportunities/view/140"
+    }
+   ],
+   "verify": {
+    "en": "Not DBJ funds. Lender product pages have no date: confirm the papers with the lender.",
+    "es": "No son fondos del DBJ. Páginas sin fecha: confirme con el prestamista.",
+    "fr": "Pas de fonds DBJ. Pages non datées : confirmez avec le prêteur.",
+    "ht": "Pa lajan DBJ. Paj yo pa gen dat: konfime ak enstitisyon an."
+   }
+  },
+  {
    "id": "vta",
    "base": 1,
    "name": {
@@ -1752,6 +2012,7 @@
  ],
  "notes": [
   {
+   "id": "unregistered",
    "if": [
     {
      "q": "registered",
@@ -1761,13 +2022,14 @@
     }
    ],
    "text": {
-    "en": "Register first. Every DBJ loan, including microfinance, needs a registered business and a Tax Compliance Certificate (some small-business loans accept a Tax Compliance Letter). Register your business name with the Companies Office of Jamaica (farmers also register with RADA), get your TRN and tax compliance papers from Tax Administration Jamaica, then come back here.",
-    "es": "Primero regístrese. Todo préstamo del DBJ, incluida la microfinanciación, exige un negocio registrado y un certificado de cumplimiento tributario. Registre su negocio en la Companies Office of Jamaica (los agricultores también en RADA), obtenga su TRN y el certificado en Tax Administration Jamaica y vuelva aquí.",
-    "fr": "Enregistrez-vous d'abord. Tout prêt DBJ, microfinance comprise, exige une entreprise enregistrée et un certificat de conformité fiscale. Enregistrez votre entreprise auprès de la Companies Office of Jamaica (les agriculteurs aussi auprès de la RADA), obtenez votre TRN et le certificat auprès de Tax Administration Jamaica, puis revenez ici.",
-    "ht": "Anrejistre anvan. Tout prè DBJ, menm mikwofinans, mande yon biznis ki anrejistre ak yon sètifika konfòmite taks. Anrejistre non biznis ou nan Companies Office of Jamaica (kiltivatè anrejistre nan RADA tou), pran TRN ou ak sètifika a nan Tax Administration Jamaica, epi tounen isit la."
+    "en": "DBJ's checklist for its loans asks for a registered business (farmers: registered with RADA) and a Tax Compliance Letter. It names no exception for microfinance, so no loan shows until you register.",
+    "es": "La lista del DBJ pide un negocio registrado (agricultores: en RADA) y una carta de cumplimiento tributario. No exceptúa la microfinanciación, así que no se muestra ningún préstamo hasta que se registre.",
+    "fr": "La liste de la DBJ exige une entreprise enregistrée (agriculteurs : auprès de la RADA) et une attestation de conformité fiscale. Elle n'exempte pas la microfinance : aucun prêt ne s'affiche avant l'enregistrement.",
+    "ht": "Lis DBJ a mande yon biznis ki anrejistre (kiltivatè: nan RADA) ak yon lèt konfòmite taks. Li pa fè eksepsyon pou mikwofinans, kidonk pa gen prè ki parèt jiskaske ou anrejistre."
    }
   },
   {
+   "id": "registering",
    "if": [
     {
      "q": "registered",
@@ -1777,10 +2039,10 @@
     }
    ],
    "text": {
-    "en": "Finish registering first: lenders can only offer a DBJ loan once your business is registered. Ask Tax Administration Jamaica for your Tax Compliance Certificate or Letter now, then come back here.",
-    "es": "Termine de registrarse primero: los prestamistas solo ofrecen préstamos del DBJ a negocios registrados. Pida ya su certificado de cumplimiento tributario a Tax Administration Jamaica y vuelva aquí.",
-    "fr": "Terminez d'abord l'enregistrement : les prêteurs n'offrent un prêt DBJ qu'aux entreprises enregistrées. Demandez dès maintenant votre certificat de conformité fiscale à Tax Administration Jamaica, puis revenez ici.",
-    "ht": "Fini anrejistre anvan: enstitisyon yo ofri prè DBJ sèlman bay biznis ki anrejistre. Mande Tax Administration Jamaica sètifika konfòmite taks ou kounye a, epi tounen isit la."
+    "en": "Lenders ask for your Tax Compliance Letter with any DBJ-backed loan, so DBJ's programmes show once you have it.",
+    "es": "Los prestamistas piden la carta de cumplimiento tributario con todo préstamo respaldado por el DBJ; sus programas aparecen cuando la tenga.",
+    "fr": "Les prêteurs demandent l'attestation de conformité fiscale pour tout prêt adossé à la DBJ ; ses programmes s'affichent une fois que vous l'avez.",
+    "ht": "Enstitisyon yo mande lèt konfòmite taks la pou tout prè DBJ; pwogram DBJ yo ap parèt lè ou genyen l."
    }
   },
   {
@@ -2216,10 +2478,10 @@
  ],
  "demo": {
   "story": {
-   "en": "Example (made up): a baker in St. Elizabeth. Hurricane Melissa took her roof and her oven. She has never heard of DBJ. She answered 8 questions on her phone.",
-   "es": "Ejemplo (ficticio): una panadera en St. Elizabeth. El huracán Melissa se llevó su techo y su horno. Nunca ha oído hablar del DBJ. Respondió 8 preguntas en su teléfono.",
-   "fr": "Exemple (fictif) : une boulangère à St. Elizabeth. L'ouragan Melissa a emporté son toit et son four. Elle n'a jamais entendu parler de la DBJ. Elle a répondu à 8 questions sur son téléphone.",
-   "ht": "Egzanp (envante): yon boulanjè nan St. Elizabeth. Siklòn Melissa pote do kay li ak fou li ale. Li pa janm tande pale de DBJ. Li reponn 8 kesyon sou telefòn li."
+   "en": "Example (made up): a baker in St. Elizabeth. Hurricane Melissa took her roof and her oven. She has never heard of DBJ. She answered 9 questions on her phone.",
+   "es": "Ejemplo (ficticio): una panadera en St. Elizabeth. El huracán Melissa se llevó su techo y su horno. Nunca ha oído hablar del DBJ. Respondió 9 preguntas en su teléfono.",
+   "fr": "Exemple (fictif) : une boulangère à St. Elizabeth. L'ouragan Melissa a emporté son toit et son four. Elle n'a jamais entendu parler de la DBJ. Elle a répondu à 9 questions sur son téléphone.",
+   "ht": "Egzanp (envante): yon boulanjè nan St. Elizabeth. Siklòn Melissa pote do kay li ak fou li ale. Li pa janm tande pale de DBJ. Li reponn 9 kesyon sou telefòn li."
   },
   "answers": {
    "need": "rebuild",
@@ -2229,7 +2491,417 @@
    "age": "established",
    "registered": "yes",
    "collateral": "none",
-   "amount": "1to5"
+   "amount": "2to5",
+   "records": "yes"
   }
- }
+ },
+ "readiness": {
+  "notLoans": [
+   "vta"
+  ],
+  "nextMaxGaps": 2,
+  "tiers": {
+   "now": {
+    "label": {
+     "en": "Ready now",
+     "es": "Listo ahora",
+     "fr": "Prêt maintenant",
+     "ht": "Pare kounye a"
+    },
+    "intro": {
+     "en": "You fit at least one programme today. Take the papers below to a lender.",
+     "es": "Hoy encaja en al menos un programa. Lleve estos documentos a un prestamista.",
+     "fr": "Vous correspondez dès aujourd'hui à au moins un programme. Apportez ces documents à un prêteur.",
+     "ht": "Ou kalifye pou omwen yon pwogram jodi a. Pote papye sa yo bay yon enstitisyon."
+    },
+    "introNoMatch": {
+     "en": "Your papers are in order, but no programme here fits this need. A bank's business team can tell you what else DBJ funds.",
+     "es": "Sus papeles están en orden, pero ningún programa aquí encaja. El equipo empresarial de un banco puede orientarle.",
+     "fr": "Vos papiers sont en règle, mais aucun programme ici ne correspond. Le service entreprises d'une banque peut vous orienter.",
+     "ht": "Papye ou yo an lòd, men pa gen pwogram isit la ki koresponn. Ekip biznis yon bank ka gide w."
+    }
+   },
+   "next": {
+    "label": {
+     "en": "Ready next",
+     "es": "Listo pronto",
+     "fr": "Prêt bientôt",
+     "ht": "Pare byento"
+    },
+    "intro": {
+     "en": "You're close. Close these gaps, usually in a few weeks, then come back.",
+     "es": "Le falta poco. Cierre estas brechas, normalmente en pocas semanas, y vuelva.",
+     "fr": "Vous y êtes presque. Comblez ces manques, en général en quelques semaines, puis revenez.",
+     "ht": "Ou prèske la. Ranje sa yo, anjeneral nan kèk semèn, epi tounen."
+    }
+   },
+   "eventually": {
+    "label": {
+     "en": "Building up",
+     "es": "En preparación",
+     "fr": "En construction",
+     "ht": "Ap bati"
+    },
+    "intro": {
+     "en": "A loan is a few steps away. Take them in this order, starting this week.",
+     "es": "El préstamo está a unos pasos. Sígalos en este orden, empezando esta semana.",
+     "fr": "Un prêt est à quelques étapes. Suivez-les dans cet ordre, dès cette semaine.",
+     "ht": "Yon prè se kèk etap ankò. Fè yo nan lòd sa a, kòmanse semèn sa a."
+    }
+   }
+  },
+  "gaps": [
+   {
+    "id": "register",
+    "if": [
+     {
+      "q": "registered",
+      "in": [
+       "no"
+      ]
+     }
+    ],
+    "size": "weeks",
+    "title": {
+     "en": "Register your business",
+     "es": "Registre su negocio",
+     "fr": "Enregistrez votre entreprise",
+     "ht": "Anrejistre biznis ou"
+    },
+    "how": {
+     "en": "Register online with the Companies Office of Jamaica. Farmers also register with RADA.",
+     "es": "Regístrese en línea en la Companies Office of Jamaica. Los agricultores también en RADA.",
+     "fr": "Enregistrez-vous en ligne auprès de la Companies Office of Jamaica. Agriculteurs : aussi auprès de la RADA.",
+     "ht": "Anrejistre sou entènèt nan Companies Office of Jamaica. Kiltivatè anrejistre nan RADA tou."
+    }
+   },
+   {
+    "id": "taxletter",
+    "if": [
+     {
+      "q": "registered",
+      "in": [
+       "no",
+       "working"
+      ]
+     }
+    ],
+    "size": "weeks",
+    "title": {
+     "en": "Get your Tax Compliance Letter",
+     "es": "Obtenga su carta de cumplimiento tributario",
+     "fr": "Obtenez l'attestation de conformité fiscale",
+     "ht": "Pran lèt konfòmite taks ou"
+    },
+    "how": {
+     "en": "Ask Tax Administration Jamaica for it, with your TRN. Every DBJ loan asks for it.",
+     "es": "Pídala a Tax Administration Jamaica con su TRN. Todo préstamo del DBJ la exige.",
+     "fr": "Demandez-la à Tax Administration Jamaica avec votre TRN. Tout prêt DBJ l'exige.",
+     "ht": "Mande Tax Administration Jamaica li, ak TRN ou. Tout prè DBJ mande l."
+    }
+   },
+   {
+    "id": "account",
+    "if": [
+     {
+      "q": "records",
+      "in": [
+       "no"
+      ]
+     }
+    ],
+    "size": "weeks",
+    "title": {
+     "en": "Open an account for the business",
+     "es": "Abra una cuenta para el negocio",
+     "fr": "Ouvrez un compte pour l'entreprise",
+     "ht": "Louvri yon kont pou biznis la"
+    },
+    "how": {
+     "en": "At a bank or credit union. Keeping business money apart builds the record lenders read.",
+     "es": "En un banco o cooperativa. Separar el dinero del negocio crea el historial que leen los prestamistas.",
+     "fr": "Dans une banque ou une coopérative. Séparer l'argent de l'entreprise crée l'historique que lisent les prêteurs.",
+     "ht": "Nan yon bank oswa kès kredi. Separe lajan biznis la bati dosye enstitisyon yo li."
+    }
+   },
+   {
+    "id": "records",
+    "if": [
+     {
+      "q": "records",
+      "in": [
+       "no"
+      ]
+     }
+    ],
+    "size": "months",
+    "title": {
+     "en": "Keep simple sales records",
+     "es": "Lleve un registro simple de ventas",
+     "fr": "Notez simplement vos ventes",
+     "ht": "Kenbe dosye lavant senp"
+    },
+    "how": {
+     "en": "Write down each sale and cost, in a book or on your phone, and keep receipts. Lenders ask for bank statements and accounts, and a few months of records shows what you earn.",
+     "es": "Anote cada venta y gasto, en un cuaderno o el teléfono, y guarde recibos. Los prestamistas piden estados de cuenta y cuentas; unos meses de registros muestran lo que gana.",
+     "fr": "Notez chaque vente et dépense, sur un cahier ou téléphone, et gardez les reçus. Les prêteurs demandent relevés et comptes ; quelques mois de suivi montrent vos revenus.",
+     "ht": "Ekri chak vant ak chak depans, nan yon liv oswa sou telefòn, epi kenbe resi. Enstitisyon yo mande relve ak kont; kèk mwa dosye montre sa ou fè."
+    }
+   },
+   {
+    "id": "tidy",
+    "if": [
+     {
+      "q": "records",
+      "in": [
+       "some"
+      ]
+     }
+    ],
+    "size": "weeks",
+    "title": {
+     "en": "Put your records in order",
+     "es": "Ordene sus registros",
+     "fr": "Mettez vos comptes en ordre",
+     "ht": "Mete dosye ou an lòd"
+    },
+    "how": {
+     "en": "Gather receipts and sales notes into one book or sheet, month by month.",
+     "es": "Reúna recibos y notas de ventas en un cuaderno u hoja, mes a mes.",
+     "fr": "Rassemblez reçus et notes de ventes dans un cahier ou tableau, mois par mois.",
+     "ht": "Mete resi ak nòt lavant yo nan yon sèl liv oswa fèy, mwa pa mwa."
+    }
+   },
+   {
+    "id": "plan",
+    "if": [
+     {
+      "q": "need",
+      "in": [
+       "help"
+      ]
+     }
+    ],
+    "size": "weeks",
+    "title": {
+     "en": "Get your plan ready",
+     "es": "Prepare su plan",
+     "fr": "Préparez votre plan",
+     "ht": "Prepare plan ou"
+    },
+    "how": {
+     "en": "The Voucher for Technical Assistance pays most of an expert's cost once you're registered. JBDC also offers support to small businesses.",
+     "es": "El Bono de Asistencia Técnica paga la mayor parte del costo de un experto si está registrado. JBDC también apoya a pequeñas empresas.",
+     "fr": "Le bon d'assistance technique paie l'essentiel d'un expert une fois enregistré. La JBDC soutient aussi les petites entreprises.",
+     "ht": "Koupon Asistans Teknik peye pi fò pri yon ekspè lè ou anrejistre. JBDC ede ti biznis tou."
+    }
+   },
+   {
+    "id": "trading",
+    "if": [
+     {
+      "q": "age",
+      "in": [
+       "new"
+      ]
+     }
+    ],
+    "size": "months",
+    "title": {
+     "en": "Build up trading time",
+     "es": "Acumule tiempo operando",
+     "fr": "Accumulez de l'ancienneté",
+     "ht": "Bati tan travay"
+    },
+    "how": {
+     "en": "Most DBJ loans want 12 months of trading. Microfinance or the voucher may fit sooner. JBDC offers support to small businesses.",
+     "es": "La mayoría de préstamos del DBJ piden 12 meses operando. La microfinanciación o el bono pueden servir antes. JBDC apoya a pequeñas empresas.",
+     "fr": "La plupart des prêts DBJ demandent 12 mois d'activité. La microfinance ou le bon peuvent convenir plus tôt. La JBDC soutient les petites entreprises.",
+     "ht": "Pi fò prè DBJ mande 12 mwa travay. Mikwofinans oswa koupon an ka bon pi vit. JBDC ede ti biznis."
+    }
+   }
+  ]
+ },
+ "overrides": [
+  {
+   "id": "orbit-uptake",
+   "tier": "gov-press",
+   "source": "Caribbean National Weekly, reporting DBJ figures",
+   "date": "2026-06-29",
+   "what": {
+    "en": "J$1.82B of ORBIT's J$2B approved by June 2026",
+    "es": "J$1.820M de los J$2.000M de ORBIT aprobados a junio 2026",
+    "fr": "1,82 Md J$ sur 2 Md J$ d'ORBIT approuvés à juin 2026",
+    "ht": "1,82 milya sou 2 milya J$ ORBIT apwouve nan jen 2026"
+   },
+   "programmes": [
+    "orbit"
+   ],
+   "facts": [
+    {
+     "k": "status",
+     "v": {
+      "en": "J$1.82B of J$2B approved (June 2026)",
+      "es": "J$1.820M de J$2.000M aprobados (jun. 2026)",
+      "fr": "1,82 Md sur 2 Md J$ approuvés (juin 2026)",
+      "ht": "1,82 milya sou 2 milya J$ apwouve (jen 2026)"
+     }
+    }
+   ],
+   "boosts": [
+    {
+     "q": "storm",
+     "in": [
+      "yes"
+     ],
+     "points": -3
+    }
+   ],
+   "verify": {
+    "en": "Most funds were approved by June 2026 (press report of DBJ figures). Ask the lender if money is still available.",
+    "es": "La mayoría de los fondos estaban aprobados a junio 2026 (prensa). Pregunte si aún hay fondos.",
+    "fr": "La plupart des fonds étaient approuvés à juin 2026 (presse). Demandez s'il en reste.",
+    "ht": "Pi fò lajan an te apwouve nan jen 2026 (laprès). Mande si gen toujou."
+   }
+  },
+  {
+   "id": "group-orbit-nearly-committed",
+   "tier": "group-notes",
+   "source": "Impact Lab group notes (Claude and outside research)",
+   "date": "2026-12-02",
+   "what": {
+    "en": "ORBIT funds nearly committed",
+    "es": "Fondos de ORBIT casi comprometidos",
+    "fr": "Fonds ORBIT presque engagés",
+    "ht": "Lajan ORBIT prèske fin angaje"
+   },
+   "programmes": [
+    "orbit"
+   ],
+   "facts": [
+    {
+     "k": "status",
+     "v": {
+      "en": "Close to fully committed",
+      "es": "Casi comprometido",
+      "fr": "Presque engagé",
+      "ht": "Prèske fin angaje"
+     }
+    }
+   ]
+  },
+  {
+   "id": "group-registration",
+   "tier": "group-notes",
+   "source": "Impact Lab group notes (Claude and outside research)",
+   "date": "2026-12-02",
+   "what": {
+    "en": "Registration required for every loan",
+    "es": "Registro exigido para todo préstamo",
+    "fr": "Enregistrement exigé pour tout prêt",
+    "ht": "Anrejistreman obligatwa pou tout prè"
+   },
+   "programmes": [
+    "m5-rebuild",
+    "m5-reboot",
+    "m5-refinance",
+    "orbit",
+    "agribiz",
+    "sme",
+    "cef",
+    "micro"
+   ],
+   "requires": [
+    {
+     "q": "registered",
+     "in": [
+      "yes"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "group-tax-certificate",
+   "tier": "group-notes",
+   "source": "Impact Lab group notes (Claude and outside research)",
+   "date": "2026-12-02",
+   "what": {
+    "en": "Tax Compliance Certificate",
+    "es": "Certificado de cumplimiento tributario",
+    "fr": "Certificat de conformité fiscale",
+    "ht": "Sètifika konfòmite taks"
+   },
+   "notes": [
+    {
+     "id": "unregistered",
+     "if": [
+      {
+       "q": "registered",
+       "in": [
+        "no"
+       ]
+      }
+     ],
+     "text": {
+      "en": "Register first. Every DBJ loan, including microfinance, needs a registered business and a Tax Compliance Certificate.",
+      "es": "Primero regístrese. Todo préstamo del DBJ exige un negocio registrado y un certificado de cumplimiento tributario.",
+      "fr": "Enregistrez-vous d'abord. Tout prêt DBJ exige une entreprise enregistrée et un certificat de conformité fiscale.",
+      "ht": "Anrejistre anvan. Tout prè DBJ mande yon biznis anrejistre ak yon sètifika konfòmite taks."
+     }
+    }
+   ]
+  }
+ ],
+ "thresholds": [
+  {
+   "id": "dbj-tcl",
+   "rule": "DBJ-backed loans (all programmes here)",
+   "below": "n/a",
+   "above": "Tax Compliance Letter at any amount",
+   "tier": "dbj-public",
+   "source": "DBJ how-to-apply (modified Aug 2025)",
+   "url": "https://dbankjm.com",
+   "status": "confirmed"
+  },
+  {
+   "id": "jnsbl-2m",
+   "rule": "JN Small Business Loans: BizBoost and TEF 5x5x5 loans, J$2M",
+   "below": "No tax certificate listed",
+   "above": "Tax Compliance Certificate",
+   "tier": "lender-public",
+   "source": "MIIC page on JNSBL BizBoost; CE Intelligence listing for TEF 5x5x5 (both undated)",
+   "url": "https://www.miic.gov.jm/node/1582",
+   "status": "unconfirmed: undated, not stated as DBJ funds"
+  },
+  {
+   "id": "mfi-micro",
+   "rule": "JNSBL micro loan (J$30k to 1M); Access Financial MicroBiz (J$100k to 500k)",
+   "below": "TRN, ID, references; no tax certificate listed",
+   "above": "n/a",
+   "tier": "lender-public",
+   "source": "CE Intelligence product listings (undated)",
+   "url": "https://www.ceintelligence.com/access_finance/finance_opportunities/view/140",
+   "status": "unconfirmed: undated"
+  },
+  {
+   "id": "vmbs",
+   "rule": "VM Building Society business loans, all tiers",
+   "below": "Tax Compliance Certificate even for micro",
+   "above": "Tax Compliance Certificate; TCL for CEF-guaranteed loans",
+   "tier": "lender-public",
+   "source": "VMBS business loan checklist, 13 Feb 2025",
+   "url": "https://vmbuildingsociety.myvmgroup.com/wp-content/uploads/Business-Loan-Checklist_dated-February-13-2025.pdf",
+   "status": "confirmed (no threshold)"
+  },
+  {
+   "id": "taj-hurricane",
+   "rule": "TAJ one-time TCC in seven hurricane-hit parishes",
+   "below": "n/a",
+   "above": "n/a",
+   "tier": "gov-press",
+   "source": "Gleaner, 25 Dec 2025",
+   "url": "",
+   "status": "expired 31 Mar 2026"
+  }
+ ]
 }

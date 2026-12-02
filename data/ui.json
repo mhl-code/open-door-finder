@@ -40,7 +40,12 @@
   "copy": "Copy text",
   "copied": "Copied",
   "again": "Start again",
-  "prototype": "Prototype built at the Claude Community Caribbean Impact Lab. Not an official DBJ service. Always confirm terms with the lender."
+  "prototype": "Prototype built at the Claude Community Caribbean Impact Lab. Not an official DBJ service. Always confirm terms with the lender.",
+  "updated": "Rule updated",
+  "readiness": "Readiness",
+  "gapsHead": "What's missing",
+  "widen": "To open more options",
+  "firstStep": "Your first step this week"
  },
  "es": {
   "brand": "Open Door",
@@ -65,7 +70,12 @@
   "copy": "Copiar texto",
   "copied": "Copiado",
   "again": "Empezar de nuevo",
-  "prototype": "Prototipo creado en el Claude Community Caribbean Impact Lab. No es un servicio oficial del DBJ. Confirme siempre las condiciones con el prestamista."
+  "prototype": "Prototipo creado en el Claude Community Caribbean Impact Lab. No es un servicio oficial del DBJ. Confirme siempre las condiciones con el prestamista.",
+  "updated": "Regla actualizada",
+  "readiness": "Preparación",
+  "gapsHead": "Lo que falta",
+  "widen": "Para abrir más opciones",
+  "firstStep": "Su primer paso esta semana"
  },
  "fr": {
   "brand": "Open Door",
@@ -90,7 +100,12 @@
   "copy": "Copier le texte",
   "copied": "Copié",
   "again": "Recommencer",
-  "prototype": "Prototype créé au Claude Community Caribbean Impact Lab. Ce n'est pas un service officiel de la DBJ. Confirmez toujours les conditions auprès du prêteur."
+  "prototype": "Prototype créé au Claude Community Caribbean Impact Lab. Ce n'est pas un service officiel de la DBJ. Confirmez toujours les conditions auprès du prêteur.",
+  "updated": "Règle mise à jour",
+  "readiness": "Niveau de préparation",
+  "gapsHead": "Ce qui manque",
+  "widen": "Pour ouvrir plus d'options",
+  "firstStep": "Votre première étape cette semaine"
  },
  "ht": {
   "brand": "Open Door",
@@ -115,6 +130,11 @@
   "copy": "Kopye tèks la",
   "copied": "Kopye",
   "again": "Rekòmanse",
-  "prototype": "Pwototip ki fèt nan Claude Community Caribbean Impact Lab. Se pa yon sèvis ofisyèl DBJ. Toujou konfime kondisyon yo ak enstitisyon prè a."
+  "prototype": "Pwototip ki fèt nan Claude Community Caribbean Impact Lab. Se pa yon sèvis ofisyèl DBJ. Toujou konfime kondisyon yo ak enstitisyon prè a.",
+  "updated": "Règ mete ajou",
+  "readiness": "Preparasyon",
+  "gapsHead": "Sa ki manke",
+  "widen": "Pou louvri plis opsyon",
+  "firstStep": "Premye etap ou semèn sa a"
  }
 }
