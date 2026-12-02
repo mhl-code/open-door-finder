@@ -465,19 +465,19 @@
     {
      "v": "yes",
      "label": {
-      "en": "Yes: books, receipts or a business account",
-      "es": "Sí: libros, recibos o cuenta del negocio",
-      "fr": "Oui : cahier, reçus ou compte de l'entreprise",
-      "ht": "Wi: liv, resi oswa kont biznis"
+      "en": "Yes: full books or a business bank account",
+      "es": "Sí: libros completos o cuenta bancaria del negocio",
+      "fr": "Oui : comptabilité complète ou compte bancaire pro",
+      "ht": "Wi: liv konplè oswa kont bank biznis"
      }
     },
     {
      "v": "some",
      "label": {
-      "en": "Some, on paper or my phone",
-      "es": "Algunos, en papel o en el teléfono",
-      "fr": "Un peu, sur papier ou téléphone",
-      "ht": "Kèk, sou papye oswa telefòn mwen"
+      "en": "Some: a cash book, supplier receipts or mobile-wallet history",
+      "es": "Algunos: cuaderno de caja, recibos de proveedores o historial de billetera móvil",
+      "fr": "Un peu : cahier de caisse, reçus fournisseurs ou historique de portefeuille mobile",
+      "ht": "Kèk: kaye lajan, resi founisè oswa istwa pòtfèy mobil"
      }
     },
     {

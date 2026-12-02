@@ -40,7 +40,7 @@ Every result says **Ready now**, **Ready next** (gaps that close in weeks) or **
 | | What | Proof |
 |---|---|---|
 | 30 | DBJ checks the rules file and confirms ORBIT's remaining funds. Pilot in St. Elizabeth and Westmoreland with two banks and one microfinance lender. Host on a DBJ address. Lender links run through DBJ's Channel, Relationship & Marketing Division. | Finder completions; referrals; owners arriving with complete papers |
-| 60 | WhatsApp and SMS version from the same file. Consent-based referral to lenders. Plain-words checklist live. | Days from first visit to decision; drop-off by step |
+| 60 | WhatsApp and SMS version from the same file. Consent-based referral to lenders. Plain-words checklist live. Cash-flow helper: weekly sales and costs in, monthly cash left shown to the owner, never as a credit score. | Days from first visit to decision; drop-off by step |
 | 90 | Second country file with a Caribbean partner (see Next islands) to prove "settings, not code". Publish the open data format. | A second country live without changing the code |
 
 ## Proof it matches correctly
@@ -53,6 +53,6 @@ Most national development banks in the region lend direct, so the closest matche
 
 ## What it costs to run
 
-A static site of about 70 KB with no servers, accounts or customer data. Updating a programme is an edit to one file.
+A static site of about 120 KB (one shareable file of about 100 KB) with no servers, accounts or customer data. Updating a programme is an edit to one file.
 
 Open source (MIT). Built only on DBJ's public information and made-up example data.

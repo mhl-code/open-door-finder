@@ -8,17 +8,17 @@ Read this while you screen-record your phone (or a phone-sized browser window). 
 
 **0:00 to 0:15. The problem**
 
-> DBJ doesn't lend to businesses. It funds banks, credit unions and microfinance lenders, who lend on. So after Hurricane Melissa, a baker in St. Elizabeth has to know which programme exists, that she applies at her bank and not at DBJ, and that a DBJ guarantee can cover collateral she doesn't have. Most people don't. Open Door is DBJ's prequalification funnel: in two minutes on a phone, it turns people who've heard about the J$12 billion pool into borrowers ready for the right lender.
+> DBJ doesn't lend to businesses; banks and credit unions lend its money on. So after Hurricane Melissa, a baker in St. Elizabeth must know which programme fits and which lender to walk into. Most people don't. Open Door turns two minutes on a phone into a borrower ready for the right lender.
 
 **0:15 to 0:55. The baker**
 
 *Tap "See an example: a baker after the hurricane".*
 
-> Nine questions, one per screen, big buttons. Her answers: rebuild, hit by the hurricane, food processing, micro business, established, registered, keeps sales records, no collateral, J$2 to 5 million.
+> Nine questions, one per screen, big buttons. She's rebuilding, registered, with no collateral, asking J$2 to 5 million.
 
 *The results appear.*
 
-> At the top it says **Ready now**. Her best fit is M5 Rebuild: up to J$50 million at 8% fixed, up to 10 years. It tells her why it fits, what to bring, and which lenders to walk into. Next is the Credit Enhancement Facility: not extra money, but a DBJ guarantee on her loan, because she has no collateral. ORBIT shows fourth, with DBJ's figure that J$1.82 billion of its J$2 billion was already approved by June.
+> At the top it says **Ready now**. Her best fit is M5 Rebuild: up to J$50 million at 8% fixed, up to 10 years. It tells her why it fits, what to bring, and which lenders to visit. Next is the Credit Enhancement Facility: not extra money, but a DBJ guarantee, because she has no collateral.
 
 *Open "Which lenders" and one plain-words term, like "guarantee".*
 
@@ -40,7 +40,7 @@ Read this while you screen-record your phone (or a phone-sized browser window). 
 
 **1:25 to 1:50. Built for the Caribbean**
 
-> Not registered? It says **Ready next** and lists the two steps, register and get the Tax Compliance Letter, so lenders see ready borrowers and DBJ sees who is weeks away. No app store, no login, about 70 KB. It works offline, and the whole finder is one file you can send by WhatsApp. Every programme, rule and lender lives in one data file, so DBJ updates terms without touching code, and another country copies the file to launch.
+> Not registered? It says **Ready next** and lists the two steps, register and get the Tax Compliance Letter, so lenders see ready borrowers and DBJ could see who is weeks away. No app store, no login, about 100 KB. It works offline, and the whole finder is one file you can send by WhatsApp. Every programme, rule and lender lives in one data file, so DBJ updates terms without touching code, and another country copies the file to launch.
 
 **1:50 to 2:00. Close**
 
