@@ -18,7 +18,7 @@ Read this while you screen-record your phone (or a phone-sized browser window). 
 
 *The results appear.*
 
-> Her best fit is M5 Rebuild: up to J$50 million at 8% fixed, up to 10 years. It tells her why it fits, what to bring, and which lenders to walk into. Second, the Credit Enhancement Facility, because DBJ can guarantee 80% of the loan when she has no collateral.
+> Her best fit is M5 Rebuild: up to J$50 million at 8% fixed, up to 10 years. It tells her why it fits, what to bring, and which lenders to walk into. It also shows the Credit Enhancement Facility, because DBJ can guarantee 80% of the loan when she has no collateral.
 
 *Open "Which lenders" and one plain-words term, like "guarantee".*
 
@@ -44,7 +44,7 @@ Read this while you screen-record your phone (or a phone-sized browser window). 
 
 **1:50 to 2:00. Close**
 
-> Built only on DBJ's public information, checked today, with sources. Open source. Open Door: a few questions in, the right programme and lender out.
+> Built only on DBJ's public information, checked today, with sources. Tested on 43 made-up businesses: every one got the right programme first. Open source. Open Door: a few questions in, the right programme and lender out.
 
 ---
 

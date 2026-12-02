@@ -26,9 +26,9 @@
     return true;
   };
 
-  const match = (a) => {
+  const match = (a, cfg = C) => {
     const out = [];
-    for (const p of C.programmes) {
+    for (const p of cfg.programmes) {
       if (!(p.requires || []).every((c) => holds(c, a))) continue;
       let score = p.base || 0;
       const why = [];
@@ -40,6 +40,8 @@
     out.sort((x, y) => y.score - x.score);
     return out;
   };
+  // Exposed so tools/check-matches.js can test the same engine the page uses.
+  window.OpenDoorEngine = { holds, match };
 
   const lendersFor = (p, a) => {
     const small = ['micro'].includes(a.size) || ['no', 'working'].includes(a.registered);

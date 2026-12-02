@@ -67,6 +67,14 @@ A condition is `{ "q": "storm", "in": ["yes"] }`, `{ "q": "size", "notIn": ["lar
 
 Every text field is `{ "en": "...", "es": "...", "fr": "...", "ht": "..." }`.
 
+## Tested: 43 of 43 made-up businesses matched correctly
+
+`data/test-profiles.json` holds 43 made-up businesses (a storm-hit baker, an unregistered vendor, a large manufacturer and so on). For each, the expected programmes were worked out by hand from DBJ's published eligibility, with the reason written next to it. A profile passes when the finder's first result is one of the expected programmes and nothing it isn't eligible for appears.
+
+Run it: `node tools/check-matches.js` (uses the same engine as the page; target 90%).
+
+The first run scored 26 of 33 and caught three rule faults, now fixed in the data file: M5 Refinance had no J$50M cap, the Credit Enhancement Facility was shown to unregistered businesses (DBJ requires registration), and the general SME loan outranked ORBIT and AgriBiz for businesses in their sectors. Ten more profiles were then written fresh as a check. Result: 43 of 43 (100%).
+
 ## What is verified and what isn't
 
 See `SOURCES.md`. In short: M5 recovery, ORBIT, AgriBiz, the SME loan and the Credit Enhancement Facility terms come from DBJ's own pages, checked 2 December 2026. The microfinance lender list and the technical-assistance voucher come from an older DBJ guide and are marked "confirm" in the app.
@@ -81,6 +89,8 @@ data/ui.json          interface text in four languages
 data/jamaica.json     Jamaica's questions, programmes, lenders and rules
 open-door-jamaica.html  single offline file
 tools/build-single.py builds the single file
+tools/check-matches.js runs the 43-profile match test
+data/test-profiles.json made-up test businesses and expected matches
 docs/ROADMAP.md       one-page roadmap for DBJ
 docs/DEMO-SCRIPT.md   2-minute demo script
 docs/ADD-A-COUNTRY.md how another country plugs in

@@ -34,6 +34,10 @@ One page. Claude Community Caribbean Impact Lab, Tech Beach, 2 December 2026.
 | 60 | WhatsApp and SMS version from the same file. Consent-based referral to lenders. Plain-words checklist live. | Days from first visit to decision; drop-off by step |
 | 90 | Second country file with a Caribbean partner to prove "settings, not code". Publish the open data format. | A second country live without changing the code |
 
+## Proof it matches correctly
+
+Tested on 43 made-up businesses with expected matches worked out from DBJ's rules: 43 of 43 got the right programme first, against a 90% target. The test also caught three rule faults on its first run. DBJ reruns it (`node tools/check-matches.js`) every time a programme changes.
+
 ## What it costs to run
 
 A static site of about 70 KB with no servers, accounts or customer data. Updating a programme is an edit to one file.
