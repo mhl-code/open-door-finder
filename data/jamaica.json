@@ -544,6 +544,18 @@
    "es": "Valor",
    "fr": "Valeur",
    "ht": "Valè"
+  },
+  "pool": {
+   "en": "Fund size",
+   "es": "Tamaño del fondo",
+   "fr": "Enveloppe",
+   "ht": "Gwosè fon an"
+  },
+  "what": {
+   "en": "What it is",
+   "es": "Qué es",
+   "fr": "Ce que c'est",
+   "ht": "Sa li ye"
   }
  },
  "programmes": [
@@ -580,6 +592,12 @@
      "q": "amount",
      "notIn": [
       "gt50"
+     ]
+    },
+    {
+     "q": "registered",
+     "in": [
+      "yes"
      ]
     }
    ],
@@ -642,6 +660,15 @@
       "es": "Hasta 80% (con condiciones)",
       "fr": "Jusqu'à 80 % (sous conditions)",
       "ht": "Jiska 80% (gen kondisyon)"
+     }
+    },
+    {
+     "k": "pool",
+     "v": {
+      "en": "J$10B of DBJ's J$12B pool (M5 + ORBIT)",
+      "es": "J$10.000M del fondo de J$12.000M del DBJ (M5 + ORBIT)",
+      "fr": "10 Md J$ sur l'enveloppe DBJ de 12 Md J$ (M5 + ORBIT)",
+      "ht": "10 milya J$ nan fon 12 milya J$ DBJ a (M5 + ORBIT)"
      }
     }
    ],
@@ -724,6 +751,12 @@
      "notIn": [
       "gt50"
      ]
+    },
+    {
+     "q": "registered",
+     "in": [
+      "yes"
+     ]
     }
    ],
    "boosts": [
@@ -771,6 +804,15 @@
       "es": "Hasta 80% (con condiciones)",
       "fr": "Jusqu'à 80 % (sous conditions)",
       "ht": "Jiska 80% (gen kondisyon)"
+     }
+    },
+    {
+     "k": "pool",
+     "v": {
+      "en": "J$10B of DBJ's J$12B pool (M5 + ORBIT)",
+      "es": "J$10.000M del fondo de J$12.000M del DBJ (M5 + ORBIT)",
+      "fr": "10 Md J$ sur l'enveloppe DBJ de 12 Md J$ (M5 + ORBIT)",
+      "ht": "10 milya J$ nan fon 12 milya J$ DBJ a (M5 + ORBIT)"
      }
     }
    ],
@@ -842,6 +884,12 @@
      "notIn": [
       "gt50"
      ]
+    },
+    {
+     "q": "registered",
+     "in": [
+      "yes"
+     ]
     }
    ],
    "boosts": [
@@ -880,6 +928,15 @@
       "es": "Hasta 10 años",
       "fr": "Jusqu'à 10 ans",
       "ht": "Jiska 10 an"
+     }
+    },
+    {
+     "k": "pool",
+     "v": {
+      "en": "J$10B of DBJ's J$12B pool (M5 + ORBIT)",
+      "es": "J$10.000M del fondo de J$12.000M del DBJ (M5 + ORBIT)",
+      "fr": "10 Md J$ sur l'enveloppe DBJ de 12 Md J$ (M5 + ORBIT)",
+      "ht": "10 milya J$ nan fon 12 milya J$ DBJ a (M5 + ORBIT)"
      }
     }
    ],
@@ -962,6 +1019,12 @@
       "30to50",
       "gt50"
      ]
+    },
+    {
+     "q": "registered",
+     "in": [
+      "yes"
+     ]
     }
    ],
    "boosts": [
@@ -1007,6 +1070,13 @@
       "fr": "Conçu pour la croissance des entreprises des secteurs prioritaires",
       "ht": "Fèt pou fè biznis nan sektè priyorite yo grandi"
      }
+    },
+    {
+     "q": "storm",
+     "in": [
+      "yes"
+     ],
+     "points": -3
     }
    ],
    "facts": [
@@ -1058,6 +1128,15 @@
       "fr": "CA sous 425 M J$ ; 60 %+ en matériel",
       "ht": "Lavant anba 425M J$; 60%+ nan ekipman"
      }
+    },
+    {
+     "k": "pool",
+     "v": {
+      "en": "J$2B programme, close to fully committed",
+      "es": "Programa de J$2.000M, casi comprometido en su totalidad",
+      "fr": "Programme de 2 Md J$, presque entièrement engagé",
+      "ht": "Pwogram 2 milya J$, prèske tout lajan an angaje"
+     }
     }
    ],
    "bring": [
@@ -1095,10 +1174,10 @@
     }
    ],
    "verify": {
-    "en": "Page dated 2025: confirm a cycle is open.",
-    "es": "Página de 2025: confirme que haya un ciclo abierto.",
-    "fr": "Page de 2025 : vérifiez qu'un cycle est ouvert.",
-    "ht": "Paj 2025: konfime gen yon sik ki louvri."
+    "en": "Funds are close to fully committed (Impact Lab briefing); DBJ's page is dated 2025. Ask the lender if money is still available.",
+    "es": "Fondos casi comprometidos (sesión del Impact Lab); la página del DBJ es de 2025. Pregunte al prestamista si aún hay fondos.",
+    "fr": "Fonds presque entièrement engagés (briefing de l'Impact Lab) ; page DBJ de 2025. Demandez au prêteur s'il reste des fonds.",
+    "ht": "Lajan an prèske fin angaje (brifing Impact Lab); paj DBJ a soti 2025. Mande enstitisyon an si gen lajan toujou."
    }
   },
   {
@@ -1128,6 +1207,12 @@
      "q": "amount",
      "notIn": [
       "gt50"
+     ]
+    },
+    {
+     "q": "registered",
+     "in": [
+      "yes"
      ]
     }
    ],
@@ -1255,6 +1340,12 @@
       "30to50",
       "gt50"
      ]
+    },
+    {
+     "q": "registered",
+     "in": [
+      "yes"
+     ]
     }
    ],
    "boosts": [
@@ -1351,10 +1442,10 @@
     "ht": "Credit Enhancement Facility (èd pou garanti)"
    },
    "plain": {
-    "en": "Not a loan: a DBJ guarantee that stands in for missing collateral. It covers up to 80% of your loan, up to J$30 million. Your lender adds it to your loan.",
-    "es": "No es un préstamo: una garantía del DBJ que sustituye la garantía que le falta. Cubre hasta 80% del préstamo, hasta J$30 millones. Su prestamista la añade.",
-    "fr": "Ce n'est pas un prêt : une garantie de la DBJ qui remplace la garantie manquante. Elle couvre jusqu'à 80 % du prêt, jusqu'à 30 millions J$. Votre prêteur l'ajoute.",
-    "ht": "Se pa yon prè: se yon garanti DBJ ki ranplase garanti ki manke a. Li kouvri jiska 80% prè w la, jiska 30 milyon J$. Enstitisyon an ajoute l sou prè w la."
+    "en": "Not extra money: a DBJ guarantee on top of a loan from your lender. It stands in for missing collateral, covering up to 80% of the loan, up to J$30 million. You still need the loan itself, for example M5 or the SME loan.",
+    "es": "No es dinero extra: una garantía del DBJ sobre un préstamo de su prestamista. Sustituye la garantía que le falta y cubre hasta 80% del préstamo, hasta J$30 millones. Igual necesita el préstamo, por ejemplo M5 o el préstamo SME.",
+    "fr": "Pas d'argent en plus : une garantie DBJ ajoutée à un prêt de votre prêteur. Elle remplace la garantie qui vous manque, jusqu'à 80 % du prêt et 30 millions J$. Il vous faut quand même le prêt, par exemple M5 ou le prêt PME.",
+    "ht": "Se pa lajan anplis: se yon garanti DBJ sou yon prè enstitisyon ou ba ou. Li ranplase garanti ki manke a, jiska 80% prè a, jiska 30 milyon J$. Ou toujou bezwen prè a menm, tankou M5 oswa prè SME a."
    },
    "requires": [
     {
@@ -1400,6 +1491,15 @@
     }
    ],
    "facts": [
+    {
+     "k": "what",
+     "v": {
+      "en": "A guarantee on a loan, not a loan",
+      "es": "Una garantía sobre un préstamo, no un préstamo",
+      "fr": "Une garantie sur un prêt, pas un prêt",
+      "ht": "Yon garanti sou yon prè, se pa yon prè"
+     }
+    },
     {
      "k": "security",
      "v": {
@@ -1478,23 +1578,6 @@
    },
    "requires": [
     {
-     "any": [
-      {
-       "q": "size",
-       "in": [
-        "micro"
-       ]
-      },
-      {
-       "q": "registered",
-       "in": [
-        "no",
-        "working"
-       ]
-      }
-     ]
-    },
-    {
      "q": "amount",
      "notIn": [
       "5to30",
@@ -1506,6 +1589,18 @@
      "q": "need",
      "notIn": [
       "help"
+     ]
+    },
+    {
+     "q": "registered",
+     "in": [
+      "yes"
+     ]
+    },
+    {
+     "q": "size",
+     "in": [
+      "micro"
      ]
     }
    ],
@@ -1521,20 +1616,6 @@
       "es": "Pensado para microempresas como la suya.",
       "fr": "Adapté aux micro-entreprises comme la vôtre.",
       "ht": "Fèt pou ti biznis tankou pa w la."
-     }
-    },
-    {
-     "q": "registered",
-     "in": [
-      "no",
-      "working"
-     ],
-     "points": 2,
-     "why": {
-      "en": "Microfinance lenders often help businesses still getting their papers in order.",
-      "es": "Las microfinancieras suelen ayudar a negocios que aún ordenan sus papeles.",
-      "fr": "La microfinance aide souvent les entreprises qui régularisent encore leurs papiers.",
-      "ht": "Mikwofinans souvan ede biznis ki poko fin regle papye yo."
      }
     }
    ],
@@ -1680,10 +1761,10 @@
     }
    ],
    "text": {
-    "en": "Most DBJ loans need a registered business and a Tax Compliance Letter. Register first (farmers register with RADA). Microfinance lenders may still help meanwhile.",
-    "es": "La mayoría de préstamos del DBJ exigen negocio registrado y carta de cumplimiento tributario. Regístrese primero (los agricultores, en RADA). Mientras tanto, una microfinanciera puede ayudar.",
-    "fr": "La plupart des prêts DBJ exigent une entreprise enregistrée et une attestation fiscale. Enregistrez-vous d'abord (les agriculteurs auprès de la RADA). La microfinance peut aider en attendant.",
-    "ht": "Pi fò prè DBJ mande yon biznis ki anrejistre ak yon lèt konfòmite taks. Anrejistre anvan (kiltivatè anrejistre nan RADA). Pandan sa a, mikwofinans ka ede."
+    "en": "Register first. Every DBJ loan, including microfinance, needs a registered business and a Tax Compliance Certificate (some small-business loans accept a Tax Compliance Letter). Register your business name with the Companies Office of Jamaica (farmers also register with RADA), get your TRN and tax compliance papers from Tax Administration Jamaica, then come back here.",
+    "es": "Primero regístrese. Todo préstamo del DBJ, incluida la microfinanciación, exige un negocio registrado y un certificado de cumplimiento tributario. Registre su negocio en la Companies Office of Jamaica (los agricultores también en RADA), obtenga su TRN y el certificado en Tax Administration Jamaica y vuelva aquí.",
+    "fr": "Enregistrez-vous d'abord. Tout prêt DBJ, microfinance comprise, exige une entreprise enregistrée et un certificat de conformité fiscale. Enregistrez votre entreprise auprès de la Companies Office of Jamaica (les agriculteurs aussi auprès de la RADA), obtenez votre TRN et le certificat auprès de Tax Administration Jamaica, puis revenez ici.",
+    "ht": "Anrejistre anvan. Tout prè DBJ, menm mikwofinans, mande yon biznis ki anrejistre ak yon sètifika konfòmite taks. Anrejistre non biznis ou nan Companies Office of Jamaica (kiltivatè anrejistre nan RADA tou), pran TRN ou ak sètifika a nan Tax Administration Jamaica, epi tounen isit la."
    }
   },
   {
@@ -1696,10 +1777,10 @@
     }
    ],
    "text": {
-    "en": "Ask Tax Administration Jamaica for your Tax Compliance Letter now. Lenders ask for it.",
-    "es": "Pida ya su carta de cumplimiento a Tax Administration Jamaica. Los prestamistas la exigen.",
-    "fr": "Demandez dès maintenant votre attestation fiscale à Tax Administration Jamaica. Les prêteurs l'exigent.",
-    "ht": "Mande Tax Administration Jamaica lèt konfòmite taks ou kounye a. Enstitisyon yo mande l."
+    "en": "Finish registering first: lenders can only offer a DBJ loan once your business is registered. Ask Tax Administration Jamaica for your Tax Compliance Certificate or Letter now, then come back here.",
+    "es": "Termine de registrarse primero: los prestamistas solo ofrecen préstamos del DBJ a negocios registrados. Pida ya su certificado de cumplimiento tributario a Tax Administration Jamaica y vuelva aquí.",
+    "fr": "Terminez d'abord l'enregistrement : les prêteurs n'offrent un prêt DBJ qu'aux entreprises enregistrées. Demandez dès maintenant votre certificat de conformité fiscale à Tax Administration Jamaica, puis revenez ici.",
+    "ht": "Fini anrejistre anvan: enstitisyon yo ofri prè DBJ sèlman bay biznis ki anrejistre. Mande Tax Administration Jamaica sètifika konfòmite taks ou kounye a, epi tounen isit la."
    }
   },
   {

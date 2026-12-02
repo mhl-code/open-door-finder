@@ -11,6 +11,8 @@ For the Development Bank of Jamaica (DBJ) first. For the Caribbean next.
 
 DBJ is a wholesale bank. It doesn't lend to businesses directly: it funds banks, credit unions and microfinance lenders, which lend on. So the baker in St. Elizabeth whose roof and oven went in Hurricane Melissa has to know that a J$50 million recovery loan at 8% exists, that she applies at her bank and not at DBJ, and that a DBJ guarantee can stand in for the collateral she doesn't have. Most don't.
 
+Open Door is DBJ's prequalification funnel. It turns the many businesses who hear about the J$12 billion pool (M5 J$10B, ORBIT J$2B) into the few who are ready to borrow: registered, matched to the right programme, and walking into the right lender with the right papers.
+
 ## What it does
 
 1. Eight plain-language questions, one per screen, big tap targets: need, hurricane damage, sector, yearly sales, time in business, registration, collateral, amount.
@@ -22,7 +24,8 @@ DBJ is a wholesale bank. It doesn't lend to businesses directly: it funds banks,
    - a plain-words explainer for each hard term (collateral, guarantee, microfinance, grace period, Tax Compliance Letter, why not DBJ directly)
    - the source and the date it was checked
 3. "Show this to the loan officer": a short summary the owner copies or shows at the counter, so the first meeting starts in the right place.
-4. Honest gaps: if the business isn't registered, is too new, too large or needs more than J$50 million, it says what to do first.
+4. Honest gaps: if the business isn't registered, it offers no loan and shows how to register, then come back. If it is too new, too large or needs more than J$50 million, it says what to do first.
+5. Live status: ORBIT is flagged as close to fully committed and ranks below M5 where both fit. The Credit Enhancement Facility is shown as what it is: a guarantee on top of a loan, not extra money.
 
 Try the example: tap **See an example: a baker after the hurricane**.
 
@@ -73,7 +76,7 @@ Every text field is `{ "en": "...", "es": "...", "fr": "...", "ht": "..." }`.
 
 Run it: `node tools/check-matches.js` (uses the same engine as the page; target 90%).
 
-The first run scored 26 of 33 and caught three rule faults, now fixed in the data file: M5 Refinance had no J$50M cap, the Credit Enhancement Facility was shown to unregistered businesses (DBJ requires registration), and the general SME loan outranked ORBIT and AgriBiz for businesses in their sectors. Ten more profiles were then written fresh as a check. Result: 43 of 43 (100%).
+The first run scored 26 of 33 and caught three rule faults, now fixed in the data file: M5 Refinance had no J$50M cap, the Credit Enhancement Facility was shown to unregistered businesses (DBJ requires registration), and the general SME loan outranked ORBIT and AgriBiz for businesses in their sectors. Ten more profiles were then written fresh as a check. Result: 43 of 43 (100%). After the Impact Lab briefing (registration required for every loan; ORBIT nearly committed), the expected results for unregistered businesses were updated to "no loan, register first" and the test still passes 43 of 43.
 
 ## What is verified and what isn't
 

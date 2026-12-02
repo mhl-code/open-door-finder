@@ -1,5 +1,5 @@
 {
- "about": "Made-up business profiles for testing Open Door's matching. No real people or businesses. 'best' lists the programmes that should come first, worked out from DBJ's published eligibility (see basis and SOURCES.md); an empty list means no programme in the file should be offered. 'mustNotShow' lists programmes the business is not eligible for, which must not appear anywhere in the results. Profiles p34 to p43 were written after the first test run and its rule fixes, as a fresh check.",
+ "about": "Made-up business profiles for testing Open Door's matching. No real people or businesses. 'best' lists the programmes that should come first, worked out from DBJ's published eligibility (see basis and SOURCES.md); an empty list means no programme in the file should be offered. 'mustNotShow' lists programmes the business is not eligible for, which must not appear anywhere in the results. Updated 2 Dec after the group's notes: registration is required for every loan, and ORBIT ranks below M5. Profiles p34 to p43 were written after the first test run and its rule fixes, as a fresh check.",
  "checked": "2026-12-02",
  "profiles": [
   {
@@ -425,18 +425,20 @@
     "amount": "lt1"
    },
    "expect": {
-    "best": [
-     "micro"
-    ],
+    "best": [],
     "mustNotShow": [
      "m5-rebuild",
      "m5-reboot",
      "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
      "cef",
+     "micro",
      "vta"
     ]
    },
-   "basis": "Microfinance lenders serve informal businesses; CEF needs a registered, tax-compliant business"
+   "basis": "Unregistered: every DBJ loan needs a registered business, so the finder offers no loan and shows the register-first steps"
   },
   {
    "id": "p18",
@@ -452,18 +454,20 @@
     "amount": "lt1"
    },
    "expect": {
-    "best": [
-     "micro"
-    ],
+    "best": [],
     "mustNotShow": [
      "m5-rebuild",
      "m5-reboot",
      "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
      "cef",
+     "micro",
      "vta"
     ]
    },
-   "basis": "Microfinance fits small informal starts; the voucher and CEF need registration"
+   "basis": "Unregistered: every DBJ loan needs a registered business, so the finder offers no loan and shows the register-first steps"
   },
   {
    "id": "p19",
@@ -480,16 +484,20 @@
    },
    "expect": {
     "best": [
-     "micro"
+     "vta"
     ],
     "mustNotShow": [
      "m5-rebuild",
      "m5-reboot",
      "m5-refinance",
-     "cef"
+     "orbit",
+     "agribiz",
+     "sme",
+     "cef",
+     "micro"
     ]
    },
-   "basis": "Microfinance; CEF needs registration to be complete"
+   "basis": "Registration not finished: no loan yet; the advice voucher and the finish-registering steps"
   },
   {
    "id": "p20",
@@ -640,15 +648,14 @@
    },
    "expect": {
     "best": [
-     "m5-rebuild",
-     "orbit"
+     "m5-rebuild"
     ],
     "mustNotShow": [
      "m5-reboot",
      "m5-refinance"
     ]
    },
-   "basis": "M5 Rebuild replaces damaged equipment; ORBIT also fits"
+   "basis": "M5 Rebuild replaces storm-damaged equipment; ORBIT is nearly committed, so it ranks below M5"
   },
   {
    "id": "p26",
@@ -717,16 +724,20 @@
     "amount": "lt1"
    },
    "expect": {
-    "best": [
-     "m5-rebuild",
-     "micro"
-    ],
+    "best": [],
     "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
      "cef",
+     "micro",
      "vta"
     ]
    },
-   "basis": "M5 is open through microfinance lenders; CEF needs registration"
+   "basis": "Unregistered: every DBJ loan needs a registered business, so the finder offers no loan and shows the register-first steps"
   },
   {
    "id": "p29",
@@ -841,19 +852,20 @@
     "amount": "lt1"
    },
    "expect": {
-    "best": [
-     "micro",
-     "agribiz"
-    ],
+    "best": [],
     "mustNotShow": [
      "m5-rebuild",
      "m5-reboot",
      "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
      "cef",
+     "micro",
      "vta"
     ]
    },
-   "basis": "Microfinance or AgriBiz; CEF needs registration"
+   "basis": "Unregistered: every DBJ loan needs a registered business, so the finder offers no loan and shows the register-first steps"
   },
   {
    "id": "p34",
@@ -869,17 +881,20 @@
     "amount": "lt1"
    },
    "expect": {
-    "best": [
-     "m5-reboot",
-     "micro"
-    ],
+    "best": [],
     "mustNotShow": [
+     "m5-rebuild",
+     "m5-reboot",
+     "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
      "cef",
-     "vta",
-     "m5-rebuild"
+     "micro",
+     "vta"
     ]
    },
-   "basis": "M5 Reboot via a microfinance lender, or microfinance; CEF needs registration",
+   "basis": "Unregistered: every DBJ loan needs a registered business, so the finder offers no loan and shows the register-first steps",
    "added": "after first fixes"
   },
   {
@@ -977,17 +992,20 @@
    },
    "expect": {
     "best": [
-     "micro"
+     "vta"
     ],
     "mustNotShow": [
      "m5-rebuild",
      "m5-reboot",
      "m5-refinance",
+     "orbit",
+     "agribiz",
+     "sme",
      "cef",
-     "orbit"
+     "micro"
     ]
    },
-   "basis": "Microfinance while registration completes",
+   "basis": "Registration not finished: no loan yet; the advice voucher and the finish-registering steps",
    "added": "after first fixes"
   },
   {

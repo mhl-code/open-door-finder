@@ -34,6 +34,15 @@ All checked 2 December 2026. Public information only. No customer data.
 - Sources disagree on M5 collateral support (80% on DBJ's page, 80 to 90% elsewhere). The app uses DBJ's 80%.
 - Yearly sales bands (J$15M, J$75M, J$425M) follow the Government enterprise size chart in the older guide. The J$425M ceiling matches DBJ's current pages.
 
+## Impact Lab briefing (2 December 2026)
+
+Group notes from the lab session, not yet confirmed on DBJ's pages:
+
+- ORBIT is close to fully committed. The app flags this and ranks ORBIT below M5.
+- Businesses must be registered to access the loans. The app offers no loan to unregistered businesses, microfinance included.
+- The announced pool is J$12B (M5 J$10B per OPM; ORBIT J$2B per DBJ). The Credit Enhancement Facility is a guarantee on top of a loan, not extra money.
+- Tax compliance: a Tax Compliance Certificate is generally required; some small-business products accept a Tax Compliance Letter. Confirm with the lender.
+
 ## Example data
 
 The baker in St. Elizabeth is a made-up example. No real customer data is used anywhere.

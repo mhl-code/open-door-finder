@@ -2,7 +2,7 @@
 
 One page. Claude Community Caribbean Impact Lab, Tech Beach, 2 December 2026.
 
-**The ask:** make the right programme findable in two minutes on a phone, so a business walks into the right lender with the right papers. The finder works today on DBJ's public information. Here is what DBJ should do next.
+**Open Door is DBJ's prequalification funnel.** DBJ has announced a J$12B pool (M5 J$10B, ORBIT J$2B). Open Door turns the many who hear about it into the few ready to borrow: registered, matched to the right programme in two minutes on a phone, and walking into the right lender with the right papers. Unregistered businesses get the steps to register, not a dead end. It works today on DBJ's public information.
 
 ## Fix first
 
@@ -10,6 +10,11 @@ One page. Claude Community Caribbean Impact Lab, Tech Beach, 2 December 2026.
 2. **Name the lenders.** The M5 page shows its lenders as logos only, and the lender list doesn't say which are banks, credit unions or microfinance. A business can't act on a logo.
 3. **A checklist written for the borrower.** DBJ's document checklist is written for the lender. Owners need one list in plain words, by programme, before their first visit.
 4. **A referral hand-off.** The "show this to the loan officer" summary becomes a referral the owner chooses to send to a lender. Then DBJ can see where people drop off between finding a programme and getting a decision.
+
+## Get the word out
+
+- **Influencers:** trusted local voices (parish leaders, market associations, radio and social media) share one link and one WhatsApp file.
+- **Testimonials:** short videos from the first businesses funded through the pilot, shown in the finder and by lenders.
 
 ## Where AI helps
 
@@ -30,7 +35,7 @@ One page. Claude Community Caribbean Impact Lab, Tech Beach, 2 December 2026.
 
 | | What | Proof |
 |---|---|---|
-| 30 | DBJ checks the rules file. Pilot in St. Elizabeth and Westmoreland with two banks and one microfinance lender. Host on a DBJ address. | Finder completions; referrals; owners arriving with complete papers |
+| 30 | DBJ checks the rules file and confirms ORBIT's remaining funds. Pilot in St. Elizabeth and Westmoreland with two banks and one microfinance lender. Host on a DBJ address. | Finder completions; referrals; owners arriving with complete papers |
 | 60 | WhatsApp and SMS version from the same file. Consent-based referral to lenders. Plain-words checklist live. | Days from first visit to decision; drop-off by step |
 | 90 | Second country file with a Caribbean partner to prove "settings, not code". Publish the open data format. | A second country live without changing the code |
 
