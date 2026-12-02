@@ -1830,7 +1830,10 @@
     "bull",
     "cop",
     "cwjccu",
-    "fhccu"
+    "fhccu",
+    "dolla",
+    "wilco",
+    "educom"
    ],
    "terms": [
     "mfi"
@@ -2485,7 +2488,13 @@
   {
    "id": "lasco",
    "name": "LASCO Financial",
-   "type": "mfi"
+   "type": "mfi",
+   "note": {
+    "en": "May have left microlending; confirm",
+    "es": "Puede haber dejado los microcréditos; confirme",
+    "fr": "A peut-être cessé le microcrédit ; à confirmer",
+    "ht": "Ka gen tan kite mikwokredi; konfime"
+   }
   },
   {
    "id": "mckayla",
@@ -2531,6 +2540,39 @@
    "id": "ncbccu",
    "name": "NCB Co-operative Credit Union",
    "type": "cu"
+  },
+  {
+   "id": "dolla",
+   "name": "Dolla Financial Services",
+   "type": "mfi",
+   "note": {
+    "en": "Nov 2023 list; confirm",
+    "es": "Lista nov. 2023; confirme",
+    "fr": "Liste nov. 2023 ; à confirmer",
+    "ht": "Lis nov 2023; konfime"
+   }
+  },
+  {
+   "id": "educom",
+   "name": "EduCom Co-operative Credit Union",
+   "type": "cu",
+   "note": {
+    "en": "Nov 2023 list; confirm",
+    "es": "Lista nov. 2023; confirme",
+    "fr": "Liste nov. 2023 ; à confirmer",
+    "ht": "Lis nov 2023; konfime"
+   }
+  },
+  {
+   "id": "wilco",
+   "name": "Wilco Finance",
+   "type": "mfi",
+   "note": {
+    "en": "Nov 2023 list; confirm",
+    "es": "Lista nov. 2023; confirme",
+    "fr": "Liste nov. 2023 ; à confirmer",
+    "ht": "Lis nov 2023; konfime"
+   }
   }
  ],
  "demo": {

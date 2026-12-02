@@ -19,5 +19,7 @@ The Impact Lab group notes came from Claude and outside research, not from DBJ (
 | M5 J$50M cap | (not in notes) | Stated for "M5 – Business Recovery" (working capital and refinancing) | None | **Used for all three M5 loans; marked as our assumption for Rebuild.** The card says to confirm it. |
 | ORBIT owner share | Borrower puts in 10% | "90% financing" (ORBIT page) | None | **Agree.** ORBIT card shows "Your share: at least 10%". |
 | Owner share, other loans | 10 to 30% of the cost | Not stated on the pages we read | None | **Shown as not confirmed** on M5 Rebuild, M5 Reboot, AgriBiz and SME cards. |
+| Microloan cap via microfinance lenders | J$750,000 per loan | Not stated on the pages we read | None | **Not used.** Left out until DBJ confirms it. |
+| Microfinance lender list | 14 lenders (May 2025); Nov 2023 list adds Dolla, EduCom, Wilco; LASCO may have left | c. 2021 guide list | None | **Added** the three, marked "confirm"; LASCO kept with a confirm note. Fund managers and investment houses left out: not where a small business borrows. |
 | CEF coverage | Up to 80% (M5), up to 90% (ORBIT and small loans) | CEF page: 80% of loan up to J$30M; ORBIT page: guarantee up to 90% | None | **DBJ wins.** CEF shows 80%; the 90% shows only on ORBIT. No "small loans" tier. |
 | CEF trading history | Over 24 months (12 for start-ups) | Not stated on the CEF page | None | **Not used.** Finder keeps its general 12-month guide. |

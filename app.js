@@ -191,7 +191,7 @@
       <details class="more"><summary>${esc(t('bring'))}</summary><ul class="check">${bringList(p, S.answers).map((b) => `<li>${esc(b)}</li>`).join('')}</ul></details>
       <details class="more" ${i === 0 ? 'open' : ''}><summary>${esc(t('where'))}</summary>
         <p class="small">${esc(tx(p.howTo))}</p>
-        <ul class="lenders">${ls.map((l, j) => `<li class="${j < 3 ? 'top' : ''}"><b>${esc(l.name)}</b> <span>${esc(tx(C.lenderTypes[l.type]))}</span></li>`).join('')}</ul>
+        <ul class="lenders">${ls.map((l, j) => `<li class="${j < 3 ? 'top' : ''}"><b>${esc(l.name)}</b> <span>${esc(tx(C.lenderTypes[l.type]))}</span>${l.note ? ` <span class="small chk">${esc(tx(l.note))}</span>` : ''}</li>`).join('')}</ul>
       </details>
       ${(p.terms || []).map(term).join('')}
       <p class="src">${esc(t('source'))}: ${(p.sources || []).map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join(', ')}${p.verify ? ` · <em>${esc(tx(p.verify))}</em>` : ''}</p>
