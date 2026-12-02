@@ -28,19 +28,19 @@ Read this while you screen-record your phone (or a phone-sized browser window). 
 
 > Every result says this is a guide, not an approval. A person at the lender makes every credit decision.
 
-*Scroll to "Show this to the loan officer". Tap Copy.*
+*Scroll to "Show this to the loan officer". Tap "Send to WhatsApp".*
 
-> She shows this summary at the counter, so the first meeting starts in the right place.
+> One tap sends this summary to her loan officer on WhatsApp.
 
 **1:15 to 1:25. Four languages**
 
 *Tap Kreyòl, then Español.*
 
-> English, Spanish, French and Kreyòl from day one, including the programme text.
+> English, Spanish, French and Kreyòl from day one.
 
 **1:25 to 1:50. Built for the Caribbean**
 
-> Not registered? It says **Ready next** and lists the two steps, register and get the Tax Compliance Letter, so lenders see ready borrowers and DBJ could see who is weeks away. No app store, no login, about 100 KB. It works offline, and the whole finder is one file you can send by WhatsApp. Every programme, rule and lender lives in one data file, so DBJ updates terms without touching code, and another country copies the file to launch.
+> Not registered? It says **Ready next** and lists the two steps, register and get the Tax Compliance Letter, so lenders see ready borrowers and DBJ could see who is weeks away. No app store, no login, about 100 KB. It works offline: it opens WhatsApp with no data, and the message goes when signal returns. The whole finder is one file you can share. Every programme, rule and lender lives in one data file, so DBJ updates terms without touching code, and another country copies the file to launch.
 
 **1:50 to 2:00. Close**
 

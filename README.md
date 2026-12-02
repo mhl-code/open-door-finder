@@ -49,6 +49,7 @@ Every result is tagged Ready now, Ready next or Building up. Counted across user
 | Rules as settings, not code | Every question, programme, lender, document and rule is in `data/jamaica.json`. `app.js` holds no country logic. Another country copies the file and changes it. See `docs/ADD-A-COUNTRY.md`. |
 | English, French, Kreyòl, Spanish from day one | All text, including programme text, ships in four languages. One tap switches. |
 | Phone-first, weak signal | No images, no web fonts, no frameworks, no tracking. About 120 KB in total; the single shareable file is about 100 KB. After the first visit it opens with no signal (service worker). |
+| Hand-off with no data | "Send to WhatsApp" and "Send by text message" put the loan-officer summary in the owner's own app. WhatsApp opens with no data and sends when signal returns; a text needs phone signal only. Nothing is sent until the owner presses Send. A WhatsApp chatbot stays on the 60-day roadmap. |
 | Works with no internet at all | `open-door-jamaica.html` is one self-contained file. Send it by WhatsApp or USB and it opens in any phone browser offline. |
 | Open data formats | Plain JSON, documented below. |
 | Open source | MIT licence. |

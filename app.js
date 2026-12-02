@@ -245,7 +245,12 @@
         <section class="handoff">
           <h3>${esc(t('showLender'))}</h3>
           <pre id="sum">${esc(summary(ms))}</pre>
-          <button type="button" class="ghost" data-act="copy">${esc(t('copy'))}</button>
+          <div class="send">
+            <button type="button" class="go" data-act="wa">${esc(t('sendWa'))}</button>
+            <button type="button" class="ghost" data-act="sms">${esc(t('sendSms'))}</button>
+            <button type="button" class="ghost" data-act="copy">${esc(t('copy'))}</button>
+          </div>
+          <p class="small">${esc(t('sendNote'))}</p>
           <span id="copied" class="small" hidden>${esc(t('copied'))}</span>
         </section>
         <button type="button" class="go" data-act="again">${esc(t('again'))}</button>
@@ -266,6 +271,14 @@
     if (a === 'back') { S.step = Math.max(-1, S.step - 1); render(); }
     if (a === 'skip') { S.step++; ask(); }
     if (a === 'again') { S.answers = {}; S.story = false; S.step = -1; render(); }
+    if (a === 'wa' || a === 'sms') {
+      // Only the owner's own tap sends anything. The app opens with the text typed in; nothing passes through us.
+      const txt = encodeURIComponent($('#sum').textContent);
+      if (a === 'sms') { location.href = `sms:?&body=${txt}`; return; }
+      location.href = `whatsapp://send?text=${txt}`; // opens the installed app, even with no data; WhatsApp sends when signal returns
+      setTimeout(() => { if (document.visibilityState === 'visible' && navigator.onLine) location.href = `https://wa.me/?text=${txt}`; }, 1500);
+      return;
+    }
     if (a === 'copy') {
       const txt = $('#sum').textContent;
       (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject())

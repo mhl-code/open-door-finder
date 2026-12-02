@@ -47,7 +47,10 @@
   "widen": "To open more options",
   "firstStep": "Your first step this week",
   "sumName": "Business name:",
-  "sumContact": "Contact (phone or email):"
+  "sumContact": "Contact (phone or email):",
+  "sendWa": "Send to WhatsApp",
+  "sendSms": "Send by text message",
+  "sendNote": "Works with no data: WhatsApp sends it when your signal returns. A text needs phone signal only. Nothing is sent until you press Send."
  },
  "es": {
   "brand": "Open Door",
@@ -79,7 +82,10 @@
   "widen": "Para abrir más opciones",
   "firstStep": "Su primer paso esta semana",
   "sumName": "Nombre del negocio:",
-  "sumContact": "Contacto (teléfono o correo):"
+  "sumContact": "Contacto (teléfono o correo):",
+  "sendWa": "Enviar por WhatsApp",
+  "sendSms": "Enviar por SMS",
+  "sendNote": "Funciona sin datos: WhatsApp lo envía cuando vuelva la señal. Un SMS solo necesita señal telefónica. No se envía nada hasta que usted pulse Enviar."
  },
  "fr": {
   "brand": "Open Door",
@@ -111,7 +117,10 @@
   "widen": "Pour ouvrir plus d'options",
   "firstStep": "Votre première étape cette semaine",
   "sumName": "Nom de l'entreprise :",
-  "sumContact": "Contact (téléphone ou e-mail) :"
+  "sumContact": "Contact (téléphone ou e-mail) :",
+  "sendWa": "Envoyer sur WhatsApp",
+  "sendSms": "Envoyer par SMS",
+  "sendNote": "Fonctionne sans données : WhatsApp l'envoie quand le réseau revient. Un SMS n'a besoin que du réseau téléphonique. Rien n'est envoyé avant que vous appuyiez sur Envoyer."
  },
  "ht": {
   "brand": "Open Door",
@@ -143,6 +152,9 @@
   "widen": "Pou louvri plis opsyon",
   "firstStep": "Premye etap ou semèn sa a",
   "sumName": "Non biznis la:",
-  "sumContact": "Kontak (telefòn oswa imèl):"
+  "sumContact": "Kontak (telefòn oswa imèl):",
+  "sendWa": "Voye sou WhatsApp",
+  "sendSms": "Voye pa tèks",
+  "sendNote": "Mache san done: WhatsApp voye l lè siyal la tounen. Yon tèks bezwen siyal telefòn sèlman. Anyen pa ale toutotan ou pa peze Voye."
  }
 }
