@@ -39,7 +39,7 @@ Every result says **Ready now**, **Ready next** (gaps that close in weeks) or **
 
 | | What | Proof |
 |---|---|---|
-| 30 | DBJ checks the rules file and confirms ORBIT's remaining funds. Pilot in St. Elizabeth and Westmoreland with two banks and one microfinance lender. Host on a DBJ address. | Finder completions; referrals; owners arriving with complete papers |
+| 30 | DBJ checks the rules file and confirms ORBIT's remaining funds. Pilot in St. Elizabeth and Westmoreland with two banks and one microfinance lender. Host on a DBJ address. Lender links run through DBJ's Channel, Relationship & Marketing Division. | Finder completions; referrals; owners arriving with complete papers |
 | 60 | WhatsApp and SMS version from the same file. Consent-based referral to lenders. Plain-words checklist live. | Days from first visit to decision; drop-off by step |
 | 90 | Second country file with a Caribbean partner (see Next islands) to prove "settings, not code". Publish the open data format. | A second country live without changing the code |
 

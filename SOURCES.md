@@ -86,6 +86,7 @@ The team confirmed these notes came from Claude and outside research, not from D
 - J$12B pool and CEF as a guarantee: supported (pool total is our sum of M5 and ORBIT).
 - CEF "up to 90% collateral under J$10M": not on DBJ's pages, so left out.
 - Application checklist (25 items, 2 Dec): the DBJ-backed items are in the app, and ORBIT now shows the 10% owner share. Credit history, CEF trading history, CEF 90% tier and CEF fee stay unconfirmed. Item by item: docs/CHECKLIST-CHECK.md.
+- Microfinance notes (2 Dec): owner share of 10 to 30% shown on M5 Rebuild, M5 Reboot, AgriBiz and SME loan cards, marked not confirmed. Older loan caps (J$100M, US$5M, J$10M entertainment window, 2015 SME line) left out as dated 2015 to 2022.
 - Ideal customer profile (2 Dec): the primary customer, a storm-hit micro farmer in St. Elizabeth, is now a test profile walked through to the loan officer's summary.
 
 ## Example data

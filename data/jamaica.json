@@ -799,6 +799,15 @@
       "fr": "Programme de 10 Md J$ (presse, déc. 2025) ; 12 Md J$ avec ORBIT",
       "ht": "Pwogram 10 milya J$ (laprès, des. 2025); 12 milya J$ ak ORBIT"
      }
+    },
+    {
+     "k": "share",
+     "v": {
+      "en": "Often 10 to 30% of the cost (not confirmed; ask your lender)",
+      "es": "A menudo 10 a 30% del costo (no confirmado; pregunte a su prestamista)",
+      "fr": "Souvent 10 à 30 % du coût (non confirmé ; demandez au prêteur)",
+      "ht": "Souvan 10 a 30% pri a (pa konfime; mande prèteur ou)"
+     }
     }
    ],
    "bring": [
@@ -947,6 +956,15 @@
       "es": "Programa de J$10.000M (prensa, dic. 2025); J$12.000M con ORBIT",
       "fr": "Programme de 10 Md J$ (presse, déc. 2025) ; 12 Md J$ avec ORBIT",
       "ht": "Pwogram 10 milya J$ (laprès, des. 2025); 12 milya J$ ak ORBIT"
+     }
+    },
+    {
+     "k": "share",
+     "v": {
+      "en": "Often 10 to 30% of the cost (not confirmed; ask your lender)",
+      "es": "A menudo 10 a 30% del costo (no confirmado; pregunte a su prestamista)",
+      "fr": "Souvent 10 à 30 % du coût (non confirmé ; demandez au prêteur)",
+      "ht": "Souvan 10 a 30% pri a (pa konfime; mande prèteur ou)"
      }
     }
    ],
@@ -1401,6 +1419,15 @@
       "fr": "1 an",
       "ht": "1 an"
      }
+    },
+    {
+     "k": "share",
+     "v": {
+      "en": "Often 10 to 30% of the cost (not confirmed; ask your lender)",
+      "es": "A menudo 10 a 30% del costo (no confirmado; pregunte a su prestamista)",
+      "fr": "Souvent 10 à 30 % du coût (non confirmé ; demandez au prêteur)",
+      "ht": "Souvan 10 a 30% pri a (pa konfime; mande prèteur ou)"
+     }
     }
    ],
    "bring": [
@@ -1532,6 +1559,15 @@
       "es": "Hasta 2 años",
       "fr": "Jusqu'à 2 ans",
       "ht": "Jiska 2 an"
+     }
+    },
+    {
+     "k": "share",
+     "v": {
+      "en": "Often 10 to 30% of the cost (not confirmed; ask your lender)",
+      "es": "A menudo 10 a 30% del costo (no confirmado; pregunte a su prestamista)",
+      "fr": "Souvent 10 à 30 % du coût (non confirmé ; demandez au prêteur)",
+      "ht": "Souvan 10 a 30% pri a (pa konfime; mande prèteur ou)"
      }
     }
    ],
